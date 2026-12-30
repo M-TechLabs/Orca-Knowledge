@@ -2186,5 +2186,19 @@
   "snapshots/20261230T191802Z/pages/ways-to-run/index.md": "bafcfd029b3a819c709d47de7a283118163654f5fd569e00e559ce813081e58b",
   "snapshots/20261230T191802Z/pages/wsl-hosts/index.md": "06cef8e09e8e4840d854de23a8d1d9fe7fcbcc0b48b39b44e6c1897a6f402648",
   "snapshots/20261230T191802Z/sitemap.xml": "d558cefa471663f8cb77e0ea74f23c206c63aa4bc29ee97590b6cf10f557c143",
-  ".gitattributes": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+  ".gitattributes": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992",
+  "operational/cards.json": "ddfc2b613373e4405300c39e3a654f93079fa5c9c903ff58e5ec7898a465882e",
+  "operational/prepare.py": "278acb182acc0ff2352a100a5d33650d667f79fc1fcbfe3632eeba12fffb3f1a",
+  "operational/provider.py": "badba4421c7ef175b1169cb06c4c1bf897cd31cef354a27cfaa412c9271c3364",
+  "operational/README.md": "90b250f3ce5940d1b2c453429e87be7387ad67940d0487079bef47f92727b4d8",
+  "operational/verify.py": "a5b08fd277a4b69b30fbbe75ef330dd9e9af05f082aec3c6d747c4a9ceec6ecc",
+  "skills/orca-automations/SKILL.md": "2603fb28ce81ff4eb0c5a65fff2032573b5ddcf040cc10ed9b141660de56effd",
+  "skills/orca-core/SKILL.md": "b3bf9f8fd6b8f4473cd2aab59d8d2d94c41ba9ddb64d9335790ada960e3d3198",
+  "skills/orca-operational-intelligence/SKILL.md": "e4952d7452aecb39cd7d641df0c2e3d513275bd850295a01d302f8b7e9a676c4",
+  "skills/orca-orchestration/SKILL.md": "148cdbb6243afd0f94347a808a0d3869f6f816501fa3f429392e9a794db88d79",
+  "skills/orca-recovery/SKILL.md": "006a44205cddebb7f7e44f0d475460afe9666c3b99bec750d8141b7324d3b715",
+  "skills/orca-resource-efficiency/SKILL.md": "867ff8f952a7f018328c1796433e880c20adab83e6b08a11fa05d25bf4ae4542",
+  "skills/orca-verification/SKILL.md": "995e9d72d695dfb1fa917ff42205ccb34066b4da7340f844ea4b629ac712eaf8",
+  "skills/orca-worker-lifecycle/SKILL.md": "9a8ec4f9bb9224dbfc560520c8cd5d8c64c26b90f5bc56835cfc174c9c61de70",
+  "skills/orca-workspaces/SKILL.md": "f9ef114f250be553ba519151d5cbf97282f455ef50c1422d28731a4779169ed7"
 }
