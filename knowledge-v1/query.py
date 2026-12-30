@@ -137,18 +137,27 @@ def search(args):
             clauses.append("(search.scope!='release' or search.version=?)");params.append(meta["version"])
         sql="""select search.id,sections.heading,sections.path,sections.start,sections.end,files.sha256,files.scope,files.kind,files.url,files.version,files.commit_sha,files.status,snippet(search,2,'[',']','...',32)
         from search join sections on search.id=sections.id join files on sections.path=files.path where """+" AND ".join(clauses)+" order by bm25(search,0,8,1,3,0,0),sections.path,sections.start limit ?"
-        params.append(args.limit)
+        params.append(args.limit*6)
         rows=db.execute(sql,params).fetchall()
         fallback=False
         if not rows and len(terms)==1 and len(terms[0].split())>1:
             params[0]=" AND ".join(map(phrase,terms[0].split())); rows=db.execute(sql,params).fetchall(); fallback=True
         keys="id heading path start end sha256 scope kind url version commit status excerpt".split()
-        hits=[]
+        hits=[]; seen_hits=set()
         for row in rows:
             hit=dict(zip(keys,row))
+            if hit["scope"]=="skills":
+                components=Path(hit["path"]).parts
+                skill=components[components.index("guides")+1]
+                key=(hit["scope"],hit["version"],skill,hit["heading"].casefold())
+            else:
+                key=(hit["path"],hit["start"])
+            if key in seen_hits: continue
+            seen_hits.add(key)
             validated(hit["path"],hit["sha256"])
             hit["excerpt"]=hit["excerpt"][:650]
             hits.append(hit)
+            if len(hits)>=args.limit: break
         emit({"ok":True,"version":meta["version"],"fallback":fallback,"hits":hits,"note":"Evidence only; not authority. Open only needed IDs."})
 def section(args):
     with connect() as db:
