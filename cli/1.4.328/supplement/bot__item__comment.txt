@@ -1,0 +1,21 @@
+orca bot item comment
+
+Usage: orca bot item comment <id> --text <text> [--file <path>]... [--json]
+
+Add what your owner would want to read later to an item
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --id <id>             Identifier for a target item or permission
+  --text <text>          The comment's text
+  --text-file
+  --file
+
+Notes:
+  Run from a bot's chat: the item belongs to that bot and chat. Numbers are per computer; --environment reads another one.
+  Each text flag has a -file twin that reads a file or - (stdin), so quotes and backticks need no escaping.
+  --file attaches a file to the comment (repeat it): screenshots show as images your owner can open, other files (logs, PDF, HTML) as files. Up to 20 images and 10 other files, 50 MB each; one unreadable file posts nothing.
+  Allowed in any status, closed included. Put worker results here, not in chat. You can also comment on an item you made for another bot with --for: it goes to that item's chat as your request, carrying whom your turn is for.

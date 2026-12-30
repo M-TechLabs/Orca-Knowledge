@@ -1,0 +1,12 @@
+orca agent hooks off
+
+Usage: orca agent hooks off [--json]
+
+Disable Orca-managed agent status hooks and remove local hook entries
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+
+Examples:
+  $ orca agent hooks off

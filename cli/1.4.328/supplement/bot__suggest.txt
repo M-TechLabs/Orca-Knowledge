@@ -1,0 +1,18 @@
+orca bot suggest
+
+Usage: orca bot suggest --title <text> --why <text> --ask <text> [--link <url>] [--json]
+
+From a look-around run: add one next step to the owner’s Suggestions
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --title <text>         Custom title for the terminal tab (omit to reset)
+  --why
+  --ask
+  --link
+
+Notes:
+  Run it from a look-around run; at most 5 a run. --ask is the exact message Start puts in the bot’s message box.

@@ -1,0 +1,17 @@
+orca bot google-setup need-user
+
+Usage: orca bot google-setup need-user <step> --note <what to do> [--json]
+
+Hand a step to the person, with what they need to do
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --step
+  --note
+
+Notes:
+  Use it for the policy box (never tick it yourself) and after one or two misses on a step.
+  While the person does the clicking (Guide me here, or Let me do this one), they do every action on that page: never click, fill or type there. Only their own card answer hands the clicking back.

@@ -1,0 +1,23 @@
+orca automations runs
+
+Usage: orca automations runs [--id <automation-id>] [--limit <n>] [--cursor <cursor>] [--json]
+
+List automation run history
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --id <id>             Identifier for a target item or permission
+  --limit <n>            Maximum number of rows to return
+  --cursor <n>           Line cursor from a previous read (returns only new output)
+
+Notes:
+  Without --limit or --cursor, reads the whole history in pages, so a large history from a paired server still fits in its replies.
+  With --limit or --cursor, prints one page (newest first, at most 100 runs) and its nextCursor; pass that as --cursor for the next page.
+
+Examples:
+  $ orca automations runs
+  $ orca automations runs --id 2f9e... --json
+  $ orca automations runs --limit 20 --json

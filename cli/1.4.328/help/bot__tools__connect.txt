@@ -1,0 +1,19 @@
+orca bot tools connect
+
+Usage: orca bot tools connect <name> [--finish <address>] [--bot <name>] [--json]
+
+Sign one of a bot's own tools in, in the browser
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --name <name>          Name for the new worktree or automation
+  --bot
+  --finish
+
+Notes:
+  Prints the page to open; the sign-in finishes when it is done in the browser.
+  Signed in on another computer? Its browser ends on a page that can't load: pass that address with --finish.
+  For a paired server’s bot (--environment), an app Orca signs in to prints its page and waits: paste the address you landed on.

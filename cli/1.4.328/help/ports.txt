@@ -1,0 +1,27 @@
+orca ports
+
+Usage: orca ports [--worktree <selector>] [--all] [--json]
+
+List the listening ports Orca detected for a workspace
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --worktree <selector>  Worktree selector such as identity:<identity>, id:<repo-id>::<path>, folder:<id> (where the command takes folder workspaces), name:<displayName>, branch:<branch>, issue:<number>, path:<path>, or active/current
+  --all                  List every listener on the workspace host, not just this workspace
+
+Notes:
+  Defaults to the Orca workspace that contains the current directory.
+  Scans the host the workspace runs on and lists the ports Orca tied to it, by process working directory (match=cwd) or command line (match=command).
+  --all lists every listener found on that host, including other workspaces and processes Orca could not tie to one. A native folder workspace needs --all, because Orca does not tie ports to folders.
+  url is the address the dev server printed in an Orca terminal; it is missing when Orca did not see one.
+  JSON rows have port, connectHost, protocol and kind (workspace, container or external), and pid and processName when Orca knows them. Only workspace rows have owner, whose confidence is cwd or command, and advertisedUrl, the url above.
+  When unavailableReason is set, the host could not be scanned; that does not mean nothing is listening. SSH workspaces opened directly from this app report it for now, while a workspace on a managed Orca server is scanned there.
+
+Examples:
+  $ orca ports
+  $ orca ports --worktree branch:feature/login --json
+  $ orca ports --all
+  $ orca ports --json | jq -r '.result.ports[0].advertisedUrl'

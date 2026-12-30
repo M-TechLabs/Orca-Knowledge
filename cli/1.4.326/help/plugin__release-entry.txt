@@ -1,0 +1,20 @@
+orca plugin release-entry
+
+Usage: orca plugin release-entry <dir> [--json]
+
+Print the catalog release entry for a plugin folder's committed HEAD
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --path <path>          Path argument for the command
+
+Notes:
+  Validates like `orca plugin validate`, then hashes the files of HEAD (not the working tree) the way install does, and prints the `releases` entry to paste into orca-catalog.json, plus the `source.path` when the plugin is a subdirectory of its repository.
+  Offline; runs only local read-only Git and never runs plugin code. Uncommitted changes are left out, with a note.
+  Fails with plugin_invalid when the folder is invalid, and with invalid_argument when it is not committed in a Git repository or HEAD has no installable release.
+  Exit codes: 0 ok, 1 error, 2 the plugin is invalid (plugin_invalid), 3 approval is needed (approval_required or approval_stale).
+
+Examples:
+  $ orca plugin release-entry .
+  $ orca plugin release-entry ./gleam-syntax --json

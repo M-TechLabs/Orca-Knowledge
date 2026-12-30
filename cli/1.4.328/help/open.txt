@@ -1,0 +1,28 @@
+orca open
+
+Usage: orca open [--new-window [<project|workspace> | --bot <bot>]] [--host <host>] [--json]
+
+Launch Orca, or open a project, workspace, or bot in a new window
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --new-window
+  --target
+  --project
+  --worktree <selector>  Worktree selector such as identity:<identity>, id:<repo-id>::<path>, folder:<id> (where the command takes folder workspaces), name:<displayName>, branch:<branch>, issue:<number>, path:<path>, or active/current
+  --bot
+  --host
+
+Notes:
+  Without --new-window, starts Orca without taking the foreground and does nothing when an Orca window is already open. Agents should run it only when the user asks or `orca status --json` reports Orca is not running or still cannot connect after about 30 seconds of retries, never to retry a failed command.
+  With --new-window <project|workspace> or --new-window --bot <bot>, opens that project, workspace, or bot in its own desktop window (starting Orca first if needed). Pass --project, --worktree, or --bot to disambiguate, and --host when the same target exists on multiple hosts.
+
+Examples:
+  $ orca open
+  $ orca open --json
+  $ orca open --new-window acme-api
+  $ orca open --new-window branch:fix-login
+  $ orca open --new-window --bot layout-owner

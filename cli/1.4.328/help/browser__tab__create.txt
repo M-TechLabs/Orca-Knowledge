@@ -1,0 +1,22 @@
+orca browser tab create
+
+Usage: orca browser tab create [--url <url>] [--worktree <selector>] [--profile <id>] [--split <right|left|down|up>] [--headless] [--on-this-device] [--focus] [--json]
+
+Create a new browser tab in the current worktree
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --url <url>            URL to navigate to
+  --worktree <selector>  Worktree selector such as identity:<identity>, id:<repo-id>::<path>, folder:<id> (where the command takes folder workspaces), name:<displayName>, branch:<branch>, issue:<number>, path:<path>, or active/current
+  --profile <id>        Browser profile id
+  --split
+  --headless             On a server or SSH host, open the tab in its own headless browser
+  --on-this-device       Open the tab in the Orca desktop here, on this computer's network
+  --focus                Show the new browser tab in its worktree without switching worktrees
+
+Notes:
+  The tab opens behind the visible one; --focus shows it in its worktree without switching worktrees. On a Linux server, WSL or SSH host, the tab opens on the Orca desktop that shows that host's tabs, and the command fails when none can. --headless opens it in the host's own headless browser instead, which no desktop or phone shows.
+  --on-this-device opens the tab in the Orca desktop on the computer that runs the command, also in a workspace on its WSL host or a paired computer. The page then uses this computer's network: `localhost` is this computer, not the workspace's host. Name such a workspace by its id, `identity:` id or `path:`; without --worktree the tab opens in the workspace the command runs in. A script or plugin that runs neither in a workspace's folder nor in an Orca terminal must pass --worktree; the floating terminal uses the workspace on screen. A WSL shell cannot use it. It never starts a WSL host.

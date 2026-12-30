@@ -1,0 +1,62 @@
+{
+  "utc": "2026-12-30T19:15:08.341878+00:00",
+  "added": [],
+  "removed": [],
+  "changed": {
+    "account add": [
+      "notes",
+      "usage"
+    ],
+    "account list": [
+      "usage"
+    ],
+    "account rm": [
+      "notes",
+      "usage"
+    ],
+    "account select": [
+      "usage"
+    ],
+    "automations create": [
+      "notes"
+    ],
+    "automations edit": [
+      "notes"
+    ],
+    "browser tab close": [
+      "usage"
+    ],
+    "browser tab create": [
+      "flags",
+      "notes",
+      "usage"
+    ],
+    "plugin restart": [
+      "summary"
+    ],
+    "serve service install": [
+      "flags",
+      "notes",
+      "usage"
+    ],
+    "workspace cleanup run": [
+      "notes"
+    ]
+  },
+  "help": [
+    "account__add",
+    "account__list",
+    "account__remove",
+    "account__rm",
+    "account__select",
+    "automations__create",
+    "automations__edit",
+    "browser__tab__close",
+    "browser__tab__create",
+    "browser__tab__switch",
+    "plugin__restart",
+    "serve__service__install",
+    "tab__move",
+    "workspace__cleanup__run"
+  ]
+}

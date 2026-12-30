@@ -1,0 +1,23 @@
+orca google bot
+
+Usage: orca google bot <bot> --on|--off|--accounts <emails> [--json]
+
+Turn a bot's use of Google on or off, or choose its accounts
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --bot
+  --on
+  --off
+  --accounts
+
+Notes:
+  Off for every bot until you turn it on. A bot then uses Google as you, like gh and orca linear: for whoever its Who can ask lets ask it, and in its automations. Turning it on says who else can ask that bot.
+  --on gives it every Google account on this computer, now and later; --accounts gives it only those (comma-separated). Without --account, its calls use the computer default if it has it, else the first account given.
+  Owner only: refused from a bot's chat.
+
+Examples:
+  $ orca google bot Scout --on
+  $ orca google bot Scout --accounts me@work.com,me@gmail.com
+  $ orca google bot Scout --off

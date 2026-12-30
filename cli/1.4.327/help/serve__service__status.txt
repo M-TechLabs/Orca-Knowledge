@@ -1,0 +1,16 @@
+orca serve service status
+
+Usage: orca serve service status [--json]
+
+Show whether this profile's orca serve service is running
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+
+Notes:
+  Reports live, exited, or unverifiable (when the service manager cannot be asked), plus why the supervisor gave up if it did.
+
+Examples:
+  $ orca serve service status
+  $ orca serve service status --json

@@ -1,0 +1,15 @@
+orca browser extension list
+
+Usage: orca browser extension list [--profile <id>] [--json]
+
+List installed browser extensions and their enabled state
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --profile <id>        Browser profile id
+
+Notes:
+  Desktop only. Defaults to the default browser profile on this Orca host.

@@ -1,0 +1,21 @@
+orca slack attach
+
+Usage: orca slack attach <place|@person> --file <path> [--text <comment> | --text-file <path|->] [--json]
+
+Attach a file in a Slack channel, thread or DM as this bot, with an optional comment
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --ref <ref>            Base ref to persist for the repo
+  --file
+  --text <text>          Text payload to send or type
+  --text-file
+
+Notes:
+  Run it from a bot's chat or one of its automation runs; it acts as that bot's own Slack app, only where the bot already is. GitHub and Linear are your owner's: use `gh` and `orca linear`.
+  A place or message is a ref from an earlier command (slack:T…:C…[:thread][:message]), a Slack link or a #name; output always shows the ref and a label. Quote #names in the shell.
+  A person (@name, user:<id> or a ref from `orca slack find @name`) gets it in the bot's DM with them, opening one if needed; in more than one workspace, use the ref find --workspace prints.
+  Any size Slack takes. To attach in the thread that woke you, use `orca bot reply --file`; an attach there is refused.

@@ -1,0 +1,16 @@
+orca bot import read
+
+Usage: orca bot import read <file|folder|->
+
+Read another app's file for an import, with anything that looks like a secret left out
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --path <path>          Path argument for the command
+
+Notes:
+  A folder lists its files and marks the ones never read. - reads what another command pipes in.
+  Refuses key, login and chat-history files (.env, auth.json, credentials/, sessions/ and the like), and replaces each line that looks like it holds a secret.

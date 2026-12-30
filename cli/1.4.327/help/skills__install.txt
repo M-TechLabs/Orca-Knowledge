@@ -1,0 +1,32 @@
+orca skills install
+
+Usage: orca skills install [--skill <name>]... [--all] [--agent <name>[,<name>]] [--local] [--force] [--dry-run] [--json]
+
+Install bundled Orca skills on this machine
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --skill <name>         Bundled skill to act on; repeat for several
+  --all
+  --agent <names>        Comma-separated install targets; default is detected agents
+  --local                Target the current project instead of the global install
+  --force                Replace skipped copies where possible, moving each to ~/.agents/.orca-skill-backups first.
+  --dry-run
+
+Notes:
+  Reads the bundled skill registry locally without contacting the Orca runtime, and needs no network, Node, Git or npx.
+  Writes the copy this Orca build ships into the shared .agents/skills folder and links it into each detected agent’s skills folder, the same way the app’s Update skills does.
+  A copy that matches an older Orca release and has only SKILL.md can update in place. A copy with extra files or other differences may be skipped.
+  Use --force to replace skipped copies where possible. Orca moves each copy it replaces, including any extra files, to ~/.agents/.orca-skill-backups first, and prints where each one went.
+  Installs globally (all projects) by default. Use --local to install into the current project; it links only into agent folders the project already has.
+  Targets the coding agents Orca detects on this host. Use --agent <name>[,<name>...] to choose them yourself, or --agent universal for the shared folder alone.
+  Use --dry-run to print what would change and the plan digest without writing; a real run plans again and writes only if the plan still matches.
+  Exits 1 when a location failed or changed while it ran; skipped folders are warnings.
+  Omit --skill and --all to list installable skill names.
+
+Examples:
+  $ orca skills install --skill orca-cli --skill orchestration
+  $ orca skills install --skill orca-cli --local
+  $ orca skills install --skill orca-cli --agent claude,codex
+  $ orca skills install --all --dry-run

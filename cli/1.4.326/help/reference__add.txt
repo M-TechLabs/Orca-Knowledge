@@ -1,0 +1,22 @@
+orca reference add
+
+Usage: orca reference add <url-or-jira-key>... --worktree <selector> [--reference-site <id>] [--json]
+
+Attach reviews or issues to a workspace
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --worktree <selector>  Worktree selector such as identity:<identity>, id:<repo-id>::<path>, folder:<id> (where the command takes folder workspaces), name:<displayName>, branch:<branch>, issue:<number>, path:<path>, or active/current
+  --url <url-or-jira-key> Full review/issue URL or Jira key; use positionals or repeated --url
+  --reference-site <id> Jira site for bare keys; see orca jira connection
+
+Notes:
+  Bare keys resolve Jira issues on the selected execution-host Jira site; use --reference-site to choose one explicitly. Other providers require full URLs.
+  Existing links are unchanged; all inputs are validated and Jira keys resolved before writing. Full URLs do not require Jira lookup.
+
+Examples:
+  $ orca reference add https://github.com/acme/api/pull/5123 https://linear.app/acme/issue/STA-1234 --worktree name:api
+  $ orca reference add ENG-123 --reference-site <id> --worktree name:api

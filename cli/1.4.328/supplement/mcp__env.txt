@@ -1,0 +1,13 @@
+orca mcp env
+
+Usage: orca mcp env <id> --agent <agent> [--workspace <id> | --outside-workspace]
+
+Print a command MCP server's saved environment for a WSL terminal's wrapper
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --id <id>             Identifier for a target item or permission
+  --agent <id>          Launch a known TUI agent in the first terminal
+  --workspace <selector> Existing worktree selector for automation runs
+  --outside-workspace

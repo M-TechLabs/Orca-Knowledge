@@ -1,0 +1,18 @@
+orca google client export
+
+Usage: orca google client export --out <file> [--json]
+
+Save this computer's Google client as a file to hand to teammates
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --out
+
+Notes:
+  Writes the Desktop app client file back out, for a teammate to `orca google client import`. Google treats this kind of client as public; each person still signs in to their own account.
+  Never contains anyone’s sign-in.
+  Owner only: refused from a bot's chat.
+
+Examples:
+  $ orca google client export --out ~/Desktop/acme-google-client.json

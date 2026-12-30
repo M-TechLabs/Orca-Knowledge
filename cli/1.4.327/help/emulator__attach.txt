@@ -1,0 +1,23 @@
+orca emulator attach
+
+Usage: orca emulator attach [device] [--gpu <avd|auto|host>] [--worktree <selector>] [--focus] [--split [--direction horizontal|vertical] [--terminal <handle>]] [--json]
+
+Attach/start helper for a device and make it active for the worktree
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --worktree <selector>  Worktree selector such as identity:<identity>, id:<repo-id>::<path>, folder:<id> (where the command takes folder workspaces), name:<displayName>, branch:<branch>, issue:<number>, path:<path>, or active/current
+  --focus                Reveal the created terminal session in Orca
+  --device
+  --gpu
+  --split                Open the emulator tab in its own split
+  --direction <dir>      Direction: up|down|left|right for scroll, horizontal|vertical for split
+  --terminal <handle>  Runtime-issued terminal handle
+
+Notes:
+  --gpu applies only when this command boots a named Android AVD: `avd` uses the renderer in the AVD config, `host` the host GPU, and `auto` the host GPU on macOS when the config sets no renderer (`hw.gpu.mode` is `auto` or missing), falling back to the AVD config if the emulator exits, and the AVD config otherwise. Omit it to use the setting in Settings > Mobile Emulator, which starts as `auto`. Running devices keep their renderer.
+  --split opens the emulator tab in its own split beside --terminal, else beside your terminal; a tab that is already open stays where it is.
+  --direction vertical puts them side by side (the default); --direction horizontal stacks them.

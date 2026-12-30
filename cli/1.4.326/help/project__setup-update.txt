@@ -1,0 +1,29 @@
+orca project setup-update
+
+Usage: orca project setup-update --setup <setup-id> [--host <host>] [--display-name <name>] [--path <path>] [--worktree-base-path <path>] [--git-username <name>] [--kind git|folder] [--state ready|not-set-up|setting-up|error|unsupported] [--method legacy-repo|imported-existing-folder|cloned|provisioned] [--json]
+
+Update project host setup metadata
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --setup run|skip|inherit Setup policy for repo-defined setup hooks
+  --host
+  --display-name <name>  Override the Orca display name
+  --path <path>          Path argument for the command
+  --worktree-base-path
+  --git-username
+  --kind
+  --state
+  --method
+
+Notes:
+  Repo-backed setups mirror safe fields onto the repo record.
+  --host picks the setup when the project is set up on more than one host under the same setup id.
+  Path and availability state changes are only supported for independent setup records.
+
+Examples:
+  $ orca project setup-update --setup github:stablyai/orca::gpu --display-name "GPU VM"
+  $ orca project setup-update --setup github:stablyai/orca::gpu --path /srv/orca --state ready --json

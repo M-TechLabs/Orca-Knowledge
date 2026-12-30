@@ -1,0 +1,15 @@
+orca agent-context
+
+Usage: orca agent-context [--json]
+
+Print the machine-readable command schema for agents
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+
+Notes:
+  Pure local read of the command registry — works without a running Orca app, so it is safe over SSH and in headless contexts.
+
+Examples:
+  $ orca agent-context --json

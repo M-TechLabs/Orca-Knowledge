@@ -1,0 +1,13 @@
+orca bot tools rm
+
+Usage: orca bot tools rm <name> [--bot <name>] [--json]
+
+Remove one of a bot's own tools
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --name <name>          Name for the new worktree or automation
+  --bot

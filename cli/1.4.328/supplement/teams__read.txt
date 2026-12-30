@@ -1,0 +1,22 @@
+orca teams read
+
+Usage: orca teams read <place> [--limit <n>] [--before <ref>] [--download <picture id> [--out <path>]] [--json]
+
+Read recent messages in a Microsoft Teams channel or thread, oldest first
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --ref <ref>            Base ref to persist for the repo
+  --limit <n>            Maximum number of rows to return
+  --before
+  --download
+  --out
+
+Notes:
+  Run it from a bot's chat or one of its automation runs; it acts in the teams that bot is in.
+  A channel is its link ("Get link to channel" in Teams), its id (19:…@thread.tacv2) or a ref (teams:<company>:<channel>). The ref of a post reads its thread. Direct messages and group chats can't be read back.
+  --limit is 1 to 100 (default 20). When older messages remain, the output ends with the --before ref that reads them.
+  Only pictures of the message that woke you can be saved: it comes with the whole command. --out names the file; else it goes under its own name here (numbered when taken). Open the path it prints.

@@ -1,0 +1,21 @@
+orca terminal rename
+
+Usage: orca terminal rename [--terminal <handle>] [--title <text>] [--json]
+
+Set or clear the title of a terminal tab
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --terminal <handle>  Runtime-issued terminal handle
+  --title <text>         Custom title for the terminal tab (omit to reset)
+
+Notes:
+  Omit --title or pass an empty string to reset to the auto-generated title.
+  A chat tab has no terminal handle; rename it with `orca chat rename`.
+
+Examples:
+  $ orca terminal rename --terminal term_abc123 --title "RUNNER"
+  $ orca terminal rename --terminal term_abc123 --json

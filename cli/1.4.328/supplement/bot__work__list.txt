@@ -1,0 +1,15 @@
+orca bot work list
+
+Usage: orca bot work list [--bot <name>] [--json]
+
+List the work a bot started: each worker, its state, PR link, age and source
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --bot
+
+Notes:
+  Run from a bot’s chat it lists that bot’s work.

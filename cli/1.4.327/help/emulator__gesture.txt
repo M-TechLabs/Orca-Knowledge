@@ -1,0 +1,24 @@
+orca emulator gesture
+
+Usage: orca emulator gesture '<json>' [--device <id>] [--worktree <selector>] [--json]
+
+Send a multi-point gesture sequence
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --points <json>        Touch points JSON (see Notes); also accepted positionally
+  --device
+  --emulator
+  --worktree <selector>  Worktree selector such as identity:<identity>, id:<repo-id>::<path>, folder:<id> (where the command takes folder workspaces), name:<displayName>, branch:<branch>, issue:<number>, path:<path>, or active/current
+
+Notes:
+  <json> is an array of 2 to 64 touch points, or {"points":[...]}; one point alone is rejected.
+  Each point is {"type":"begin"|"move"|"end","x":<0..1>,"y":<0..1>}, top-left origin.
+  Send begin, then any move points, then end. Orca paces the points; there is no delay field.
+  iOS only: an optional integer "edge" marks a system edge gesture (0 none, 1 left, 2 top, 3 bottom, 4 right).
+
+Examples:
+  $ orca emulator gesture '[{"type":"begin","x":0.5,"y":0.8},{"type":"move","x":0.5,"y":0.4},{"type":"end","x":0.5,"y":0.2}]' --json

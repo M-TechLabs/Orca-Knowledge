@@ -1,0 +1,18 @@
+orca linear list
+
+Usage: orca linear list [--filter assigned|created|all|completed|open] [--team <key|id>] [--limit <n>] [--workspace <id>|all] [--json]
+
+List Linear issues for task triage
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --filter
+  --team
+  --limit <n>            Maximum number of rows to return
+  --workspace <id>      Connected Linear workspace id
+
+Examples:
+  $ orca linear list --filter assigned --limit 10 --json

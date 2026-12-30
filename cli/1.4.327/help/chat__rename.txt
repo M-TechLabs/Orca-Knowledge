@@ -1,0 +1,21 @@
+orca chat rename
+
+Usage: orca chat rename [--session <id>] --name <text> [--json]
+
+Rename a chat tab
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --session <id>        Chat session id (defaults to the chat this runs in)
+  --name <text>         New name for the chat
+
+Notes:
+  --session takes the chat session id `orca agent launch` prints, the `orca_session_id:` ID `orca agent list` prints, or a copied chat tab ID. Run inside a chat, it defaults to that chat; with --environment it is required.
+  The name shows in the tab, the sidebar, Session History and on paired phones, the same as renaming the tab by hand.
+
+Examples:
+  $ orca chat rename --name "Migrate auth to OAuth"
+  $ orca chat rename --session <sessionId> --name "Release notes" --json

@@ -1,0 +1,22 @@
+orca bot item reassign
+
+Usage: orca bot item reassign <id> --to <bot:<name>|owner> [--chat <id>] [--note <text>] [--expected-version <n>] [--json]
+
+Reassign an open item to another bot or to your owner
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --id <id>             Identifier for a target item or permission
+  --to
+  --chat
+  --note
+  --note-file
+  --expected-version
+
+Notes:
+  Run from a bot's chat: the item belongs to that bot and chat. Numbers are per computer; --environment reads another one.
+  Each text flag has a -file twin that reads a file or - (stdin), so quotes and backticks need no escaping.
+  Assign to another bot (--to bot:<name>, waking it) or owner (--to owner, no wake); never a worker.

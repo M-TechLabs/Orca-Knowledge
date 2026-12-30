@@ -1,0 +1,24 @@
+orca computer get-app-state
+
+Usage: orca computer get-app-state --app <name|bundle|pid:N> [--window-id <id> | --window-index <n>] [--worktree <selector> | --session <id>] [--element-index <n>] [--query <text>] [--max-elements <n>] [--restore-window] [--no-screenshot] [--screenshot-format <png|jpeg>] [--screenshot-scale <n>] [--screenshot-max-edge <px>] [--json]
+
+Capture a compact accessibility snapshot of an app
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --worktree <selector>  Worktree selector such as identity:<identity>, id:<repo-id>::<path>, folder:<id> (where the command takes folder workspaces), name:<displayName>, branch:<branch>, issue:<number>, path:<path>, or active/current
+  --session <id>        Snapshot namespace for a related computer-use workflow
+  --app <app>            App name, bundle ID, or pid:N
+  --window-id <id>      Target a window id from list-windows
+  --window-index <n>   Target a window index from list-windows
+  --restore-window     Bring the target window forward and use foreground input; takes over the user's screen, so ask the user first
+  --no-screenshot       Skip screenshot capture after the operation
+  --screenshot-format <png|jpeg> Screenshot image format (default png)
+  --screenshot-scale <n> At most n screenshot pixels per window point; 1 drops Retina detail
+  --screenshot-max-edge <px> Shrink the screenshot so its longer side fits
+  --element-index <n>   Read only this element and its descendants, including any the window snapshot cut off
+  --query <text>        Show only elements whose line contains this text, with their ancestors
+  --max-elements <n>    Show at most n elements of the accessibility tree

@@ -1,0 +1,19 @@
+orca linear comment delete
+
+Usage: orca linear comment delete <commentId> [--workspace <id>] [--json]
+
+Delete a Linear comment
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --workspace <id>      Connected Linear workspace id
+  --id <commentId>      Linear comment id (a UUID)
+
+Notes:
+  Comment ids come from `comment add` output or `orca linear issue <id> --comments --json`.
+
+Examples:
+  $ orca linear comment delete <commentId> --json

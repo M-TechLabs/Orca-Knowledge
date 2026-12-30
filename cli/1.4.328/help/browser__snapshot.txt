@@ -1,0 +1,24 @@
+orca browser snapshot
+
+Usage: orca browser snapshot [--interactive] [--compact] [--depth <n>] [--selector <css>] [--urls] [--delta | --full] [--worktree <selector>] [--json]
+
+Capture an accessibility snapshot of the active browser tab
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --interactive          Only interactive elements (buttons, inputs, links); no page text
+  --compact              Drop empty structural nodes
+  --depth <n>            Limit the tree to n levels
+  --selector <css>       Snapshot only the element matching this CSS selector
+  --urls                 Include link URLs
+  --delta                Return only what changed since the last --delta snapshot
+  --full                 Return the whole tree and reset the --delta baseline
+  --worktree <selector>  Worktree selector such as identity:<identity>, id:<repo-id>::<path>, folder:<id> (where the command takes folder workspaces), name:<displayName>, branch:<branch>, issue:<number>, path:<path>, or active/current
+  --page <id>            Stable browser page id from `orca browser tab list --json`
+
+Notes:
+  Without flags the snapshot is the whole accessibility tree, including page text.
+  Each page keeps one --delta baseline: a navigation, a large change or different flags return the whole tree again and replace it.

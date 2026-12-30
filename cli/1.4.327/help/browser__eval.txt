@@ -1,0 +1,20 @@
+orca browser eval
+
+Usage: orca browser eval --expression <js> [--worktree <selector>] [--json]
+
+Evaluate JavaScript in the browser page context
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --expression <js>     JavaScript expression to evaluate
+  --worktree <selector>  Worktree selector such as identity:<identity>, id:<repo-id>::<path>, folder:<id> (where the command takes folder workspaces), name:<displayName>, branch:<branch>, issue:<number>, path:<path>, or active/current
+  --expect-url <url>     Fail before acting unless the page is at this exact absolute URL
+  --page <id>            Stable browser page id from `orca browser tab list --json`
+
+Notes:
+  On desktop, --json keeps result.result as text and adds result.value for serializable values up to 20000 characters.
+  When value is absent, parse result.result only when result.resultEncoding is "json". Older desktops and non-JSON values such as undefined have no encoding.
+  Headless servers return native values such as false and 42 in result.result.

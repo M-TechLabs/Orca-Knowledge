@@ -1,0 +1,11 @@
+orca artifacts delete
+
+Usage: orca artifacts delete <id> [--api-url <url>] [--json]
+
+Delete an artifact owned by the signed-in Orca account
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --api-url
+  --id <id>             Identifier for a target item or permission

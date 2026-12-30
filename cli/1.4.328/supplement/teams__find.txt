@@ -1,0 +1,18 @@
+orca teams find
+
+Usage: orca teams find <name|link> [--json]
+
+List Microsoft Teams channels by name or link
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --query <text>        Search text for matching refs
+  --workspace <selector> Existing worktree selector for automation runs
+
+Notes:
+  Run it from a bot's chat or one of its automation runs; it acts in the teams that bot is in.
+  Takes the whole name. Only standard channels of the teams the bot is in are found: by link or id, and for your owner also by name, in teams your owner is in.
+  Never picks one for you; pass the ref you mean to the next command.

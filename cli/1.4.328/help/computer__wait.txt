@@ -1,0 +1,25 @@
+orca computer wait
+
+Usage: orca computer wait --app <name|bundle|pid:N> (--text <text> | --enabled <text> | --window-title <text>) [--timeout <ms>] [--window-id <id> | --window-index <n>] [--worktree <selector> | --session <id>] [--json]
+
+Wait until an app shows text, enables a control, or opens a window
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --worktree <selector>  Worktree selector such as identity:<identity>, id:<repo-id>::<path>, folder:<id> (where the command takes folder workspaces), name:<displayName>, branch:<branch>, issue:<number>, path:<path>, or active/current
+  --session <id>        Snapshot namespace for a related computer-use workflow
+  --app <app>            App name, bundle ID, or pid:N
+  --window-id <id>      Target a window id from list-windows
+  --window-index <n>   Target a window index from list-windows
+  --text <text>          Wait until an element line contains this text
+  --enabled <text>       Wait until elements containing this text exist and none is disabled
+  --window-title <text>  Wait until one of the app's windows has this in its title
+  --timeout <ms>         How long to wait before failing with wait_timeout (default 10000)
+
+Notes:
+  Polls the accessibility tree (or, for --window-title, the window list) until the condition holds, then prints the matching elements or windows. Matching is a case-insensitive substring, like get-app-state --query.
+  --enabled holds once an element contains the text and no element containing it is disabled.
+  --timeout defaults to 10000 ms (at most 120000); on timeout the command fails with wait_timeout.

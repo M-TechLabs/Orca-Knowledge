@@ -1,0 +1,16 @@
+orca window list
+
+Usage: orca window list [--json]
+
+List open Orca desktop windows
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+
+Notes:
+  Lists the main window and any popped-out project, bot, workspace or tab windows, along with focus and claim metadata.
+
+Examples:
+  $ orca window list
+  $ orca window list --json

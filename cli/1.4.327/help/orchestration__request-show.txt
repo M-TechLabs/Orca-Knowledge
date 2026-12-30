@@ -1,0 +1,20 @@
+orca orchestration request-show
+
+Usage: orca orchestration request-show --request <request_id> [--on <server>] [--json] [--full]
+
+Ask whether one orchestration mutation request already took effect
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --request
+  --on
+  --full                 Print the full record Orca returned instead of the concise view
+
+Notes:
+  Read-only: it never starts, retries, or settles anything, so it is safe to run after any lost response.
+  completed means the mutation landed and --retry-request replays the recorded outcome instead of starting a second one. pending means the original mutation is still running or Orca restarted before recording its outcome; wait for a live original command, otherwise replay with --retry-request.
+  absent means this runtime holds no receipt for that request under your caller identity: it never arrived, it failed before recording anything, or the receipt was pruned. Absent is not proof that nothing happened.
+  A command about a worker on a paired server keeps its receipt on that server; --on <server> asks there.

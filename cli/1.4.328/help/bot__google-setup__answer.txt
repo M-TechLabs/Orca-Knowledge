@@ -1,0 +1,18 @@
+orca bot google-setup answer
+
+Usage: orca bot google-setup answer <path|account|kind|services|step> --values <a,b> [--json]
+
+Record what the person typed as their answer to a setup card, so the card locks to it
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --card
+  --values
+
+Notes:
+  Only for what the person typed in chat; their clicks are recorded already and reach you as "Card google-setup/<card> answered: …".
+  A typed Do it for me or Take over from here is refused: ask them to press it on the card, in the Home Chat where the setup's cards are.
+  While the person does the clicking (Guide me here, or Let me do this one), they do every action on that page: never click, fill or type there. Only their own card answer hands the clicking back.

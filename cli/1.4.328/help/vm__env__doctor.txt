@@ -1,0 +1,22 @@
+orca vm env doctor
+
+Usage: orca vm env doctor [--path <worktree>] [--run-setup] [--json]
+
+Check that this environment can run agents on the workspace
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --path <path>          Path argument for the command
+  --run-setup
+
+Notes:
+  Runs on the machine you call it from, against the checkout at --path (default: the current directory).
+  Checks required CLIs (git plus what the repo manifests imply), coding-agent CLIs and their sign-in, that the Git remote is reachable and a dry-run push is authorized, the orca.yaml setup script, and free disk space.
+  Without --run-setup it only reports whether setup has run here. --run-setup runs scripts.setup again and fails on a nonzero exit; it can take minutes and changes the checkout like a normal setup run.
+  Exits 1 when any check fails. Warnings keep ok: true, so read every check before calling the environment clean.
+
+Examples:
+  $ orca vm env doctor
+  $ orca vm env doctor --json
+  $ orca vm env doctor --path /workspace/repo --run-setup --json

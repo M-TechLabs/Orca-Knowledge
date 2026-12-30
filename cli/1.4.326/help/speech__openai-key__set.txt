@@ -1,0 +1,19 @@
+orca speech openai-key set
+
+Usage: orca speech openai-key set [--json] < key-file
+
+Save the OpenAI key cloud voice dictation uses on this host, read from stdin
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+
+Notes:
+  Reads the key from stdin so it never lands in shell history or a process list.
+  The host that runs dictation seals it, so a headless `orca serve` host can use it.
+
+Examples:
+  $ printf %s "$OPENAI_API_KEY" | orca speech openai-key set
+  $ $env:OPENAI_API_KEY | orca speech openai-key set

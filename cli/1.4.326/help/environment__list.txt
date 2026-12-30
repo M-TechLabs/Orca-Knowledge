@@ -1,0 +1,12 @@
+orca environment list
+
+Usage: orca environment list [--json]
+
+List saved Orca runtime environments
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+
+Notes:
+  Answers from this machine’s pairing store. --environment and --pairing-code are rejected rather than ignored, because there is no other host that could answer.

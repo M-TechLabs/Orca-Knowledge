@@ -1,0 +1,15 @@
+orca serve service uninstall
+
+Usage: orca serve service uninstall [--json]
+
+Stop and remove this profile's orca serve service
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+
+Notes:
+  Stops the service and removes its unit file. The terminal daemon and its sessions keep running.
+
+Examples:
+  $ orca serve service uninstall

@@ -1,0 +1,19 @@
+orca worktree activate
+
+Usage: orca worktree activate --worktree <selector> [--json]
+
+Ask its host to open a worktree, waking a sleeping recipe VM behind it
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --worktree <selector>  Worktree selector such as identity:<identity>, id:<repo-id>::<path>, folder:<id> (where the command takes folder workspaces), name:<displayName>, branch:<branch>, issue:<number>, path:<path>, or active/current
+
+Notes:
+  With --environment naming a recipe VM that is asleep, Orca on this computer wakes the VM first and waits for it.
+  Folder workspaces cannot be activated from the CLI yet; open them from the Orca sidebar.
+
+Examples:
+  $ orca worktree activate --worktree branch:fix-login --environment sandbox

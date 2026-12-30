@@ -1,0 +1,15 @@
+orca artifacts update
+
+Usage: orca artifacts update <file> [--api-url <url>] [--json]
+
+Update a file previously shared from this Orca profile
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --api-url
+  --file
+
+Notes:
+  Publish only when the user explicitly asks to publish through Orca. A request for "a link" or "a page" is not that, and a provider the user names wins.
+  Only a person can allow publishing (Settings → Artifacts), and a team can block it. On artifact_sharing_disabled or sharing_unavailable_on_host nothing was uploaded: do not retry, deliver the file another way.

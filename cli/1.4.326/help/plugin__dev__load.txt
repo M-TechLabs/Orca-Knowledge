@@ -1,0 +1,26 @@
+orca plugin dev load
+
+Usage: orca plugin dev load <dir> [--approve <fingerprint>] [--json]
+
+Load a plugin folder into Orca as a development plugin
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --dir
+  --approve
+
+Notes:
+  Adds the folder to Settings → Plugins → Development folders on the Orca host; it overrides an installed plugin with the same key.
+  Orca reloads the plugin when its files change. For an approved panel, editor or worker, later code edits run without asking again; new access does not.
+  .ts, .tsx, .mts and .jsx files load without a build step. When the folder uses them (or components panels) and is on this machine, this also refreshes its .orca/types typings, like `orca plugin types`.
+  Content-only plugins (themes, icons, syntaxes, translations) need no approval. Anything that runs code or acts in Orca fails with approval_required, which lists exactly what it would be granted, why, and the command to re-run with --approve <fingerprint>. The fingerprint is bound to that plugin, version, files and access; anything different needs a new one.
+  Without approval the folder stays loaded but nothing in it runs.
+  With --environment the folder is a path on that Orca server; pass it absolute.
+  Exit codes: 0 ok, 1 error, 2 the plugin is invalid (plugin_invalid), 3 approval is needed (approval_required or approval_stale).
+
+Examples:
+  $ orca plugin dev load ./dusk-theme
+  $ orca plugin dev load ./notes-editor --json

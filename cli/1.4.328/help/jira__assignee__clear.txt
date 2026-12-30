@@ -1,0 +1,16 @@
+orca jira assignee clear
+
+Usage: orca jira assignee clear <key> [--site <id>] [--json]
+
+Clear a Jira issue assignee
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --site
+  --key <key>            Key argument for this command
+
+Examples:
+  $ orca jira assignee clear ENG-123 --json

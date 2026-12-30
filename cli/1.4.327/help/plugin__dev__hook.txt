@@ -1,0 +1,21 @@
+orca plugin dev hook
+
+Usage: orca plugin dev hook <dir|plugin-key> <hook> --data <json> [--json]
+
+Run a hook through a development plugin's worker and print what the chain decided
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --target
+  --event
+  --data
+
+Notes:
+  Runs the worker's `orca.hooks.on` handlers with that plugin as the only one in the chain, under the same deadline and checks as a real hook; nothing in Orca acts on the result. The plugin must be an approved development plugin listing the hook in contributes.hooks.
+  --data is the hook's event as JSON (the host API reference lists them). Prints `{ pluginKey, event, decision }`, where decision is `{ kind: 'continue', event }` or `{ kind: 'deny', reason }`. A timeout or throw counts as passing and shows in `orca plugin logs`.
+
+Examples:
+  $ orca plugin dev hook . terminal.send --data '{"terminalId":"t1","text":"rm -rf /","enter":true,"inputKind":"driving"}'

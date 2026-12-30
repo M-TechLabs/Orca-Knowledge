@@ -1,0 +1,22 @@
+orca telegram post
+
+Usage: orca telegram post <place|owner|@person> (<text> | --text-file <path|->) [--json]
+
+Post a message in Telegram to the owner, an allowed person or a group you are both in as this bot
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --ref <ref>            Base ref to persist for the repo
+  --text <text>          Text payload to send or type
+  --text-file
+
+Notes:
+  Run it from a bot's chat or one of its automation runs; it acts as that bot's own Telegram bot locally on this host.
+  A place or message is `owner`, a person by exact @username/name/id, or a ref from `orca telegram find` or `post` (telegram:<botId>:<chatId>[:<threadId>][:<messageId>]). A group takes its ref or id, not its name.
+  A message ref replies to that message. To answer the thread that woke you, use `orca bot reply`; a post there is refused.
+  Prints the message ref so you can reply under your post.
+  Text is Markdown, up to 4096 characters.
+  Pass multiline text as a file with --text-file <path> (- reads stdin), not a heredoc: heredocs can hang the shell when macOS pipe memory is low.

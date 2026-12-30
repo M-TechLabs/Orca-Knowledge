@@ -1,0 +1,21 @@
+orca orchestration worker-keep-open
+
+Usage: orca orchestration worker-keep-open --dispatch <dispatch_id> [--retry-request <id>] [--json] [--full]
+
+Keep a worker open after it finishes
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --dispatch
+  --retry-request <id>  Reissue an earlier request by its ID; replays its result instead of repeating it
+  --full                 Print the full record Orca returned instead of the concise view
+
+Notes:
+  Records a durable exception that a later explicit worker-release clears; a Keep open the user chose in the app clears only once the worker's process exited and its worktree was deleted.
+  Cancels the automatic release an accepted worker_done schedules; it also works on an active worker, before it reports.
+  For a worker on a connected server, the retain is recorded on that server when it supports automatic release.
+  A settled Dispatch created by orchestration dispatch has no owned terminal resource and is reported retained without process action.
+  Performs no process or filesystem action.

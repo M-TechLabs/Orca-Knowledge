@@ -1,0 +1,25 @@
+orca bot item list
+
+Usage: orca bot item list [--bot <name>] [--status <s>[,<s>]] [--all] [--chat <id>|--here] [--link <ref>] [--limit <n>] [--cursor <c>] [--json]
+
+List a bot's items, newest change first
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --bot
+  --status
+  --all
+  --chat
+  --here
+  --link
+  --everyone
+  --limit <n>            Maximum number of rows to return
+  --cursor <c>           Cursor printed with the previous page
+
+Notes:
+  Open items (Needs you, In progress, Waiting, Planned) by default; --all adds closed ones; --status picks exact statuses and wins over --all.
+  --link <ref> lists only items linking that PR, URL or file; a PR URL and pr:<owner/repo#n> match.
+  50 a page (at most 100 with --limit); pass the printed --cursor for the next page.

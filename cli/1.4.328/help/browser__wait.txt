@@ -1,0 +1,23 @@
+orca browser wait
+
+Usage: orca browser wait [--selector <sel>] [--timeout <ms>] [--text <text>] [--url <pattern>] [--load <state>] [--fn <js>] [--state <hidden|visible>] [--worktree <selector>] [--json]
+
+Wait for element, text, URL, load state, JS condition, or timeout
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --selector <sel>       Wait for an element by ref or CSS selector
+  --timeout <ms>         How long to wait for the condition, or a plain pause
+  --text <text>          Wait until this text appears on the page
+  --url <pattern>        Wait until the page URL contains this text or matches a glob
+  --load <state>         Wait for load or domcontentloaded (networkidle only on quiet pages)
+  --fn <js>              Wait until this JavaScript expression is truthy
+  --state <state>        With --selector, wait for hidden or visible
+  --worktree <selector>  Worktree selector such as identity:<identity>, id:<repo-id>::<path>, folder:<id> (where the command takes folder workspaces), name:<displayName>, branch:<branch>, issue:<number>, path:<path>, or active/current
+  --page <id>            Stable browser page id from `orca browser tab list --json`
+
+Notes:
+  With a condition, --timeout is how long to wait for it (default 25000 ms). Without one, --timeout is a plain pause.

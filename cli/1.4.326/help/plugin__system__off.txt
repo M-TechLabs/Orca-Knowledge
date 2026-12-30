@@ -1,0 +1,18 @@
+orca plugin system off
+
+Usage: orca plugin system off [--json]
+
+Turn plugins off for the Orca host
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+
+Notes:
+  Stops every plugin and keeps installs, approvals and development folders. Never needs approval.
+  Pauses the automations plugins created; they stay paused when plugins are turned back on.
+
+Examples:
+  $ orca plugin system off

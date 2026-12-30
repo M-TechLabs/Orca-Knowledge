@@ -1,0 +1,17 @@
+orca jira priority set
+
+Usage: orca jira priority set <key> --to-id <priorityId> [--site <id>] [--json]
+
+Set a Jira issue priority
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --site
+  --key <key>            Key argument for this command
+  --to-id
+
+Examples:
+  $ orca jira priority set ENG-123 --to-id 2 --json

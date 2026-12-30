@@ -1,0 +1,19 @@
+orca google status
+
+Usage: orca google status [--check] [--json]
+
+Show the Google client and accounts on this computer, which services work, and which bots may use them
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --check
+
+Notes:
+  Google sign-ins are kept by the Orca running on this computer (your Mac or an `orca serve` server) and never leave it.
+  Each service reads Ready, Needs permission (reconnect and allow it), API off (with the Google Cloud page that turns it on), or Blocked by your company admin.
+  --check reads each service again now instead of showing the last check.
+
+Examples:
+  $ orca google status
+  $ orca google status --check

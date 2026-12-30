@@ -1,0 +1,13 @@
+orca mcp exec
+
+Usage: orca mcp exec <id> --agent <agent> [--workspace <id> | --outside-workspace]
+
+Start one of this host's command MCP servers with its saved environment
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --id <id>             Identifier for a target item or permission
+  --agent <id>          Launch a known TUI agent in the first terminal
+  --workspace <selector> Existing worktree selector for automation runs
+  --outside-workspace

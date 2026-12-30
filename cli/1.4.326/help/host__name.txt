@@ -1,0 +1,20 @@
+orca host name
+
+Usage: orca host name [--name <name>] [--json]
+
+Show or set the name this Orca runtime reports to connected clients
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --name <name>          Name reported to clients by the selected runtime
+
+Notes:
+  With --name, updates the answering runtime over its authenticated connection. Use an empty value to return to the detected computer name.
+  Without --name, prints the name and platform the answering runtime reports.
+
+Examples:
+  $ orca host name
+  $ orca host name --name build-server

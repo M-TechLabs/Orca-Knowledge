@@ -1,0 +1,18 @@
+orca lark find
+
+Usage: orca lark find <name|@person> [--workspace <ref>] [--json]
+
+List Feishu / Lark group chats and known people matching a name
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --query <text>        Search text for matching refs
+  --workspace <selector> Existing worktree selector for automation runs
+
+Notes:
+  Run it from a bot's chat or one of its automation runs; it acts as that bot's own Feishu / Lark app locally on this host.
+  Lists group chats the bot belongs to and known people; Feishu / Lark does not enumerate 1:1 DM chats, so use a person ref to DM them.
+  Pass --workspace with a ref from `orca bot connectors` when the bot has more than one Feishu / Lark app.

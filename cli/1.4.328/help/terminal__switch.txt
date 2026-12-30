@@ -1,0 +1,20 @@
+orca terminal switch
+
+Usage: orca terminal switch [--terminal <handle>] [--json]
+
+Ask Orca to show a terminal tab
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --terminal <handle>  Runtime-issued terminal handle
+
+Notes:
+  It asks an Orca window to show the terminal; agents should run it only when the user asked to switch.
+  With --environment, Orca asks this machine's desktop app first, then that server's window if the terminal was not shown here.
+  This is a request. With --json, result.focus.navigated: false means no window confirmed it, so do not tell the user their screen changed.
+
+Examples:
+  $ orca terminal switch --terminal term_abc123

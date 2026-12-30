@@ -1,0 +1,16 @@
+orca bot import plan
+
+Usage: orca bot import plan --file <plan.json> [--json]
+
+Show your owner your plan for bringing a bot over from another app, as a card in your chat
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --file
+
+Notes:
+  Run it from your chat. The file is JSON: {"app","name","again"?,"items":[{"group":"comes|changed|already|stays","what","to"?,"why"}]}.
+  Your owner ticks what to bring and answers in this chat; write nothing before that answer.

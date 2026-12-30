@@ -1,0 +1,232 @@
+{
+  "version": "1.4.328",
+  "repository": "https://github.com/stablyai/orca",
+  "commit": "4f816346f01766765b7f5898dac160e3fed0160a",
+  "blobs": {
+    "src/cli/agents/agent-models.ts": {
+      "git_blob": "576a1ce68508138da216802a224d607de4f3b5e9",
+      "sha256": "c41bc53a4e57e86137067a3e7441b3f06e0453c98b79fffbd15b52566292f628",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/agents/agent-models.ts"
+    },
+    "src/cli/orchestration/identity/session-caller-flags.ts": {
+      "git_blob": "388498a0a2b0c010794a535b597eb842278a3fde",
+      "sha256": "11a9708e2719ed090a232ba72b01dcf02af9734d72ef71f0d2596aca26f1b39b",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/orchestration/identity/session-caller-flags.ts"
+    },
+    "src/cli/orchestration/runs/run-handlers.ts": {
+      "git_blob": "e5aead07918fc4689d7325dc156ed735e374bfd7",
+      "sha256": "97730597e83923ae40f04bc88c9bac99681a5d2bdceeaf8061ffc89d214994a3",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/orchestration/runs/run-handlers.ts"
+    },
+    "src/main/antigravity/acp/antigravity-acp-launch-spec.ts": {
+      "git_blob": "17720c2e8d0b03fecacc57b254bbe019b891280d",
+      "sha256": "89431c0de77afaed4b52b72c4372dda5aab8096768b9d6b7aa19c03e469ba6af",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/antigravity/acp/antigravity-acp-launch-spec.ts"
+    },
+    "src/main/antigravity/orca-home/antigravity-cli-settings.ts": {
+      "git_blob": "31b5c5bcdde6182afe150a04458c05530fd8eb3b",
+      "sha256": "f3f3a7ec5b7090e478e9ea5eba72c807ed0c407196a24e93c1ae85182b11eb63",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/antigravity/orca-home/antigravity-cli-settings.ts"
+    },
+    "src/main/automations/automation-due-runs.ts": {
+      "git_blob": "105e87f4769abddfacab417087ebdff9d7dd4748",
+      "sha256": "fcbce59347856744fa00a54fee56dc31b659b103cae9e0a81fb5389f522e60a7",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/automations/automation-due-runs.ts"
+    },
+    "src/main/automations/automation-service-options.ts": {
+      "git_blob": "7807022c124ff7b565f68005d4199fa75d042877",
+      "sha256": "e5078f2bf7322f6e83724313d5a2caca87b42282afb680086f48a1b1a7a01a07",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/automations/automation-service-options.ts"
+    },
+    "src/main/automations/automation-service.ts": {
+      "git_blob": "a0851fec0e543dbf2111b377eb874f4bcdfab61a",
+      "sha256": "5ab41d8a985597cee32266be81f2eab1988c4f2252604ca6182a0e8921eb0868",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/automations/automation-service.ts"
+    },
+    "src/main/automations/dispatch/automation-dispatch-request.ts": {
+      "git_blob": "98b92326e5bb89271c02614b97e224ea867f47a5",
+      "sha256": "59fff0770a39a9594cd57c79f32629d63db57cf29d206a1775f620df28fe92da",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/automations/dispatch/automation-dispatch-request.ts"
+    },
+    "src/main/automations/dispatch/automation-launch-runner.ts": {
+      "git_blob": "1707ada37cea9009393dcb20bc81c5d6015bb572",
+      "sha256": "2b1ca9ce44dc8fdd64cdeeeb5b29119ef8156988c4a4b1ee3e6da6dc6a0bf1e0",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/automations/dispatch/automation-launch-runner.ts"
+    },
+    "src/main/automations/dispatch/automation-launch-steps.ts": {
+      "git_blob": "b2080d5132128aab1188a7dc95d132013210f286",
+      "sha256": "a7b779e24a8a3f972ecfde11ec8a15223ad9d05f1e667b234013a10f97ffb26e",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/automations/dispatch/automation-launch-steps.ts"
+    },
+    "src/main/automations/dispatch/automation-restart-catch-up.ts": {
+      "git_blob": "ccdd49fad49f89e816c3ea16bfa001c5f3d6c2c0",
+      "sha256": "fc49afb2faa96e7ffde71510c6f570c51a35caabf02bd4fd9b827fcc9146e562",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/automations/dispatch/automation-restart-catch-up.ts"
+    },
+    "src/main/automations/dispatch/bot-automation-precheck-env.ts": {
+      "git_blob": "904b65f5e753046e0cfcee449136dcaaca489060",
+      "sha256": "c95a096fb333f3141185975a4e58c0e7361377adc18d87578a69dac496c0e22d",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/automations/dispatch/bot-automation-precheck-env.ts"
+    },
+    "src/main/automations/dispatch/earlier-run-waits.ts": {
+      "git_blob": "685b813843da9da2ba4d513626bf3151ac0335b4",
+      "sha256": "1d2e514fd86430cf14b1d1fba67ed0325ef13c70697838e37cb2d4f2d4fafbf0",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/automations/dispatch/earlier-run-waits.ts"
+    },
+    "src/main/automations/dispatch/precheck-runner.ts": {
+      "git_blob": "d46608203b434b54e22613c1eb24fe5c759e7b74",
+      "sha256": "ef2a993497f380ca4ca864c54d3eaafea2987b3c0987667ff4e7b5d4fffa6ee9",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/automations/dispatch/precheck-runner.ts"
+    },
+    "src/main/automations/runtime-automation-service.ts": {
+      "git_blob": "702fa05ce9eca784816e6f6573961633f12d588c",
+      "sha256": "6773feef8ea7478c330568c21c506f19f3d03b10ea81dfd8a94e0b286ba25672",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/automations/runtime-automation-service.ts"
+    },
+    "src/main/bots/items/bot-items-input.ts": {
+      "git_blob": "2132dcc5c7e798476a21828c33f119eba13d9a59",
+      "sha256": "383922d4943c34e8f1ac46f82f257b75c3cbd213423f69e47a48a4e26f3a609d",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/bots/items/bot-items-input.ts"
+    },
+    "src/main/claude/structured/launch/claude-discovery-options.ts": {
+      "git_blob": "76f02a88e1e1c810d455a827767d1cec7c3a9700",
+      "sha256": "14987bd2ba3080f87354044c49a7e4891e80eb1d9b28ccb9443962325a66157d",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/claude/structured/launch/claude-discovery-options.ts"
+    },
+    "src/main/claude/structured/launch/claude-structured-launch-resolution.ts": {
+      "git_blob": "a0b3f76d2a098b8bb80832b16c76fa9a196283f4",
+      "sha256": "e2b197fd5e1fcbbd4048d4431494efca88ce19fd40427fda98b0defd63aa795c",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/claude/structured/launch/claude-structured-launch-resolution.ts"
+    },
+    "src/main/git/worktrees/content-paths/worktree-include-file.ts": {
+      "git_blob": "87f57da57847bf38aac3c10c88ae8bc1890e2e3a",
+      "sha256": "d9ccccd437464b7d388fc41a818ebae946a84da2780a9fc7e16955ee055566c9",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/git/worktrees/content-paths/worktree-include-file.ts"
+    },
+    "src/main/native-chat/agent-model-catalog/agent-model-catalog-entry.ts": {
+      "git_blob": "8d5c1af8f7b53bb55047abe50e1b3310d09e8f16",
+      "sha256": "0c1f3e815ffd996acc4d2eeccd5534e0be431b3838a40524e63d70baa029f2a4",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/native-chat/agent-model-catalog/agent-model-catalog-entry.ts"
+    },
+    "src/main/native-chat/agent-model-catalog/agent-model-catalog-live-listings.ts": {
+      "git_blob": "f43b49b33bfbbedca4762e780a998556004d06dc",
+      "sha256": "877b743e72c9f26420fd3355c57b0b50146e48c96512939252f21da000c8380a",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/native-chat/agent-model-catalog/agent-model-catalog-live-listings.ts"
+    },
+    "src/main/persistence/applying-settings/automatic-account-switch-settings-update.ts": {
+      "git_blob": "520c565e03725f6fd6e2035af3c580acab54de3f",
+      "sha256": "f2d7f8d35a493b7901e1135dc27535bb153f5c12ff20691bac867b89a087517c",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/persistence/applying-settings/automatic-account-switch-settings-update.ts"
+    },
+    "src/main/providers/accounts/automatic-account-switch.ts": {
+      "git_blob": "ac07cb801fa402c023c4f23e3e305470583da32e",
+      "sha256": "a017174b3b69958611db7ee27483dfa179c0f0a92645ee8712a5364bfd79a1f7",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/providers/accounts/automatic-account-switch.ts"
+    },
+    "src/main/rate-limits/providers/claude/claude-usage-credits.ts": {
+      "git_blob": "9ae27009ba8d4454f696ff75b33ea2c955da44b5",
+      "sha256": "827ef3ddc616478ccd4e6627c3fd3590cc6e2d52b177bb4df4c3faf30ec017b5",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/rate-limits/providers/claude/claude-usage-credits.ts"
+    },
+    "src/main/runtime/orchestration/db/worker-terminal/worker-terminal-listing.ts": {
+      "git_blob": "3613e5fab3dc9be7704129f99d674f3a835eb25f",
+      "sha256": "f1dc68d79d0d088fa146ba1c1546e5d835b5027fa0fd2ae8a1fb87b3db4ac61c",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/runtime/orchestration/db/worker-terminal/worker-terminal-listing.ts"
+    },
+    "src/main/runtime/orchestration/db/worker-terminal/worker-terminal-resource-selection.ts": {
+      "git_blob": "aa1b1e6270a7533d89663486a685534ce6a6bdfc",
+      "sha256": "b8d29d1fdb4c52427d105d574ea0cb3d48cba4416faaea4933f988147c18eeab",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/runtime/orchestration/db/worker-terminal/worker-terminal-resource-selection.ts"
+    },
+    "src/main/runtime/orchestration/terminal-authority/release/worker-terminal-ownership.ts": {
+      "git_blob": "562dafd5a3c776cddc634cec190bb69f10e64ad8",
+      "sha256": "ab1835a3bf10136953da38513e3fc465d77ad3d93d5093ec4fa9656218c5c957",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/runtime/orchestration/terminal-authority/release/worker-terminal-ownership.ts"
+    },
+    "src/main/runtime/orchestration/terminal-authority/structured-sessions/structured-worker-terminal-read.ts": {
+      "git_blob": "2018d637cafe99db1218381545aee8e8d993c53b",
+      "sha256": "4859a5e28d4cb155afae4688c8875820a1ae9867963edc637daaa2bb44067a9a",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/runtime/orchestration/terminal-authority/structured-sessions/structured-worker-terminal-read.ts"
+    },
+    "src/main/runtime/orchestration/terminal-authority/structured-sessions/structured-worker-terminal-refusal.ts": {
+      "git_blob": "d2190da4a07baafb5bc55d1b722f8975f06030d6",
+      "sha256": "7a01a971f5de2a18f574433b0bf24c7204590cee0430219d1517affc90b84a1c",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/runtime/orchestration/terminal-authority/structured-sessions/structured-worker-terminal-refusal.ts"
+    },
+    "src/main/runtime/rpc/methods/bots/items/worker-origin.ts": {
+      "git_blob": "f73f292f10d7ade2d6b523114320dd4cbd533b19",
+      "sha256": "71ae8a5ddad78acf16ad6dea39bcbe3625d93da88b00265e165f2b3571200ccc",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/runtime/rpc/methods/bots/items/worker-origin.ts"
+    },
+    "src/main/runtime/rpc/methods/orchestration/runs/runs.ts": {
+      "git_blob": "b3e50139f44e80cf2785d868f25c27c59063e241",
+      "sha256": "af333a6804c65c945a427a25f84cf067d483d4b959e7eaf8c514c5a94429890d",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/runtime/rpc/methods/orchestration/runs/runs.ts"
+    },
+    "src/main/runtime/rpc/methods/orchestration/structured-workers/orchestration-worker-start-mode.ts": {
+      "git_blob": "5526ebfdfccaa2189db432ddfc5c0fe16b11cdc7",
+      "sha256": "82b58cefbd162deaa7e05eae9d2780c32250fc213e7fb2accd8e0c58ddb7f293",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/runtime/rpc/methods/orchestration/structured-workers/orchestration-worker-start-mode.ts"
+    },
+    "src/main/runtime/rpc/methods/orchestration/worker/worker-start-method.ts": {
+      "git_blob": "1b7bb4ba470fe2e1bcaecabc99d17659be05fa9b",
+      "sha256": "cface858918041ae0e7bcffb5776e3d51ea78406baae437d234f3dc6f6447779",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/runtime/rpc/methods/orchestration/worker/worker-start-method.ts"
+    },
+    "src/main/updater/lifecycle/windows-update-install-directory.ts": {
+      "git_blob": "7e804ff83f9b9b9cb8987a06726ae2ca699a6d66",
+      "sha256": "c0e14ea229afffff99a392248607727659396b62a757ec0325c788967fcc5083",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/updater/lifecycle/windows-update-install-directory.ts"
+    },
+    "src/main/workspaces/cleanup/chat-history/deleted-workspace-chat-history-sweep.ts": {
+      "git_blob": "7680139c399c0dbf79c6863989eedd2932af6dc5",
+      "sha256": "15b4660993311b36f72333d37f1e83a2fbb085de66b36ceafb99768f0145c2be",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/workspaces/cleanup/chat-history/deleted-workspace-chat-history-sweep.ts"
+    },
+    "src/main/workspaces/creation/worktree-content-paths.ts": {
+      "git_blob": "3855607b20a743511225b93849cb852165d2aced",
+      "sha256": "b817116ffcad6c42211785de588077a6462709d366e27068fda73c6f63349fea",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/workspaces/creation/worktree-content-paths.ts"
+    },
+    "src/shared/agent-accounts/antigravity/antigravity-chat-auth-config.ts": {
+      "git_blob": "cfd5d7e384f1a013c9accd1f6fa1bf2a760ed381",
+      "sha256": "52993487d4037d90975f29a753d5ec6bbbef3425c6a39647ad0edd379a7b11d1",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/shared/agent-accounts/antigravity/antigravity-chat-auth-config.ts"
+    },
+    "src/shared/agent-accounts/automatic-switch-providers.ts": {
+      "git_blob": "cb6625f377a20b3e8c4949939a95ad4d210da21a",
+      "sha256": "72093f14734ef1823ba770eb2ee8822d55dddf96862879fcf15107fe7e5d6482",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/shared/agent-accounts/automatic-switch-providers.ts"
+    },
+    "src/shared/agent-session/lifecycle/launch/agent-session-caller-env.ts": {
+      "git_blob": "fc3bae2545a0b075a8bfa8ff39534a8a011e796f",
+      "sha256": "9b4f06cbcedff175dfb13a3f1d9bff651cbfb13c7c9a900bb67b9e81e93ad354",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/shared/agent-session/lifecycle/launch/agent-session-caller-env.ts"
+    },
+    "src/shared/agent-usage/rate-limits/antigravity-usage-buckets.ts": {
+      "git_blob": "909eae3038f76fd11ca6d6cd520f9bb6ecbe0567",
+      "sha256": "540adc9437677d8d811bf7a0fce0be143393059067fc8e6cf5806cd257e494bb",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/shared/agent-usage/rate-limits/antigravity-usage-buckets.ts"
+    },
+    "src/shared/automations/history/automation-run.ts": {
+      "git_blob": "02183df8a4156e544817e896abb9379465f9ce5e",
+      "sha256": "86999b0cbbe6cb9b5d27ade33e4afbb59ddedf55b96e58a3ecef7d453d1ebc4f",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/shared/automations/history/automation-run.ts"
+    },
+    "src/shared/bots/items/bot-items.ts": {
+      "git_blob": "4748357006a3d3cd375748474f60e2b646dcd20f",
+      "sha256": "12fece800b7b9b517da0b1ee330de67f26f99e4048822ae988ea5768ca410c19",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/shared/bots/items/bot-items.ts"
+    },
+    "src/shared/orchestration/fleet/orchestration-fleet-worker-projection.ts": {
+      "git_blob": "2676e514e2bf420a48043805af0d3dcc8c7295ad",
+      "sha256": "92519a98fac0d9763d8882546e063a3383355f8a18ca23d6025e7a6f77cfa64f",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/shared/orchestration/fleet/orchestration-fleet-worker-projection.ts"
+    },
+    "src/shared/orchestration/workers/orchestration-worker-start-result.ts": {
+      "git_blob": "583f47102a69b3822569168fd9bff17c9c13f15d",
+      "sha256": "145750f0dd3f2cf694bdffa3121a402cb1527dba932f71327bedc1922d0afb3e",
+      "source": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/shared/orchestration/workers/orchestration-worker-start-result.ts"
+    }
+  }
+}

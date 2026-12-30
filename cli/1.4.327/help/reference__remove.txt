@@ -1,0 +1,18 @@
+orca reference remove
+
+Usage: orca reference remove [<url>...] [--key <key>...] --worktree <selector> [--json]
+
+Detach reviews or issues from a workspace
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --worktree <selector>  Worktree selector such as identity:<identity>, id:<repo-id>::<path>, folder:<id> (where the command takes folder workspaces), name:<displayName>, branch:<branch>, issue:<number>, path:<path>, or active/current
+  --url <url>            Full review or issue URL; pass all URLs positionally or all as repeated --url
+  --key <key>            Opaque key from reference list; repeat for several
+
+Notes:
+  Use full URLs, or opaque --key values from reference list for older links without URLs.
+  Removing an absent link succeeds without changing the workspace.

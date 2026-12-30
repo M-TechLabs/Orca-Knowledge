@@ -1,0 +1,19 @@
+orca slack react
+
+Usage: orca slack react <message> <emoji> [--remove] [--json]
+
+Add or remove an emoji reaction on a Slack message as this bot
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --ref <ref>            Base ref to persist for the repo
+  --emoji
+  --remove
+
+Notes:
+  Run it from a bot's chat or one of its automation runs; it acts as that bot's own Slack app, only where the bot already is. GitHub and Linear are your owner's: use `gh` and `orca linear`.
+  A place or message is a ref from an earlier command (slack:T…:C…[:thread][:message]), a Slack link or a #name; output always shows the ref and a label. Quote #names in the shell.
+  The emoji is a common one (👍 🎉) or its :shortcode:. Reacting twice, or removing one that is gone, is not an error. In the Slack thread that woke you, `orca bot reply --react` needs no ref; Orca manages 👀 and ✅ there, and a reaction that is your whole response ends with a final message of only NO_REPLY.

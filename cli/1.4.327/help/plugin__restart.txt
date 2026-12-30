@@ -1,0 +1,20 @@
+orca plugin restart
+
+Usage: orca plugin restart <plugin-key> [--json]
+
+Stop a plugin's worker so its next command or event starts it fresh
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --plugin
+
+Notes:
+  Never needs approval and keeps the plugin enabled. Also clears a worker stopped for crashing repeatedly.
+  Dev folders restart their worker on file changes already; use this to rerun startup code.
+  Exit codes: 0 ok, 1 error, 2 the plugin is invalid (plugin_invalid), 3 approval is needed (approval_required or approval_stale).
+
+Examples:
+  $ orca plugin restart acme.notes

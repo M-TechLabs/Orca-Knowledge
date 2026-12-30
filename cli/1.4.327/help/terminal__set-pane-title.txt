@@ -1,0 +1,22 @@
+orca terminal set-pane-title
+
+Usage: orca terminal set-pane-title [--terminal <handle>] --title <text> [--json]
+
+Set or clear the title of one terminal pane
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --terminal <handle>  Runtime-issued terminal handle
+  --title <text>         Custom title for one pane (pass "" to reset)
+
+Notes:
+  Sets the title of ONE pane. Split panes share a tab, so terminal rename cannot address one of them; use this command for a single pane.
+  Requires the running Orca desktop; headless pane title changes are not supported.
+  Pass --title "" to clear the pane back to its automatic title.
+
+Examples:
+  $ orca terminal set-pane-title --terminal term_abc123 --title "RUNNER"
+  $ orca terminal set-pane-title --terminal term_abc123 --title "" --json

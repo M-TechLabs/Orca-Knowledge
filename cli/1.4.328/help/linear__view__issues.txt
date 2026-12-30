@@ -1,0 +1,22 @@
+orca linear view issues
+
+Usage: orca linear view issues <id|url> [--limit <n>] [--workspace <id>] [--json]
+
+List issues in a Linear custom view
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --limit <n>            Max issues to return (default and cap 216)
+  --workspace <id>      Connected Linear workspace id
+  --id <id|url>         Linear custom view UUID, slug, or URL
+
+Notes:
+  Accepts a custom view UUID, slug, or https://linear.app/<org>/view/<id-or-slug> URL.
+  Omitting --limit returns up to 216 issues (the RPC cap); result.truncated is true if more exist.
+
+Examples:
+  $ orca linear view issues https://linear.app/acme/view/923e0ba3-43e8-4c3e-ba7c-086dbdc554ce --json
+  $ orca linear view issues 923e0ba3-43e8-4c3e-ba7c-086dbdc554ce --limit 50 --json

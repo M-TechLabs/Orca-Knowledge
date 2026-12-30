@@ -1,0 +1,27 @@
+orca bot item add
+
+Usage: orca bot item add --title <text> [--description <markdown>] [--done-means <text>] [--status planned|in-progress] [--link <ref>]... [--for bot:<name>] [--chat <id>] [--json]
+
+Track a deliverable or a decision for your owner as an item
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --title <text>         The item's title
+  --description
+  --description-file
+  --done-means
+  --done-means-file
+  --status
+  --link
+  --for bot:<name>       Make the item for another bot
+  --chat
+
+Notes:
+  Run from a bot's chat: the item belongs to that bot and chat. Numbers are per computer; --environment reads another one.
+  Each text flag has a -file twin that reads a file or - (stdin), so quotes and backticks need no escaping.
+  Before adding an item about a PR, issue or thread, run `orca bot item list --link <it>`; if one already covers it, update that item.
+  For work already underway, --link its workers (dispatch:<ctx_id>) and its PR by full URL when known; workers started later with `worker-start --item <n>` link themselves.
+  --for bot:<name> makes the item for another bot, in its Home Chat or --chat; --chat alone makes it in another of your own chats. Either is sent as a request, carrying whom your turn is for, and a refused request makes no item.

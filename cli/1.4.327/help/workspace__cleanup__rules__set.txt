@@ -1,0 +1,26 @@
+orca workspace cleanup rules set
+
+Usage: orca workspace cleanup rules set --rule <rule> --on|--off [--json]
+
+Turn one host-wide automatic cleanup rule on or off
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --rule
+  --on
+  --off
+
+Notes:
+  Agents: run this only when the user explicitly asks for it.
+  Runs on the Orca that owns the repos: this computer by default, or a paired server with --environment or --pairing-code.
+  Rules: bot-workspaces, merged, unchanged, inactive, automation-runs, orchestration-workers. Pass exactly one bare --on or --off.
+  Changes only the selected enabled flag; keeps age thresholds, actions, keep-when protections and project overrides. The host requires settings-write permission.
+  Saving may schedule automatic cleanup under the enabled rules. Saving does not immediately remove a selection, and turning a rule off does not undo removals or cancel an already-running deletion.
+  Refuses to save if the target host or its cleanup rules changed after reading them, or if a cleanup pass blocks saving. If a request is not saved or times out, read the rules again before retrying.
+
+Examples:
+  $ orca workspace cleanup rules set --rule bot-workspaces --off
+  $ orca workspace cleanup rules set --rule merged --on --environment server --json

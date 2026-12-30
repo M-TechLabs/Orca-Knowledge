@@ -1,0 +1,20 @@
+orca bot google-setup set
+
+Usage: orca bot google-setup set [--account <email>] [--accounts <a,b>] [--kind work|personal] [--project <id>] [--services gmail,calendar,files] [--page <browser page id>] [--json]
+
+Record the account, work or personal, the project id, the services, or the page
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --account
+  --accounts
+  --kind
+  --project
+  --services
+  --page <id>            Stable browser page id from `orca browser tab list --json`
+
+Notes:
+  With one Google account signed in on the page, set --account to it. With two or more, set --accounts and the owner picks on a card.

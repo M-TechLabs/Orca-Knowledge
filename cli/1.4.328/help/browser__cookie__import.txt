@@ -1,0 +1,20 @@
+orca browser cookie import
+
+Usage: orca browser cookie import --from <family> [--browser-profile <dir>] --domain <site> [--domain <site>...] [--page <id> | --profile <id>] [--worktree <selector>] [--json]
+
+Import site cookies from another browser into an Orca profile
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --from <family>        Source browser id or name from `orca browser cookie sources` (e.g. chrome)
+  --browser-profile <dir> Source browser profile directory from `orca browser cookie sources` (e.g. Default)
+  --domain <site>        Site domain to import cookies for; repeat for up to 10 sites
+  --profile <id>        Browser profile id
+  --worktree <selector>  Worktree selector such as identity:<identity>, id:<repo-id>::<path>, folder:<id> (where the command takes folder workspaces), name:<displayName>, branch:<branch>, issue:<number>, path:<path>, or active/current
+  --page <id>            Stable browser page id from `orca browser tab list --json`
+
+Notes:
+  Agents must pass at least one --domain (up to 10 sites) and wait for the person to approve the request on the browser page.

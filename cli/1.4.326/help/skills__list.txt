@@ -1,0 +1,16 @@
+orca skills list
+
+Usage: orca skills list [--json]
+
+List version-matched skill guides bundled with this Orca CLI
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+
+Notes:
+  Reads bundled guide metadata locally without contacting the Orca runtime.
+  With --json, prints a topics array of canonical names and one-line descriptions.
+  Use `orca skills get <name>` for the compact guide, `--full` for its full reference package, or `orca skills install` to install skills.

@@ -1,0 +1,23 @@
+orca linear view list
+
+Usage: orca linear view list [--model issue|project|all] [--limit <n>] [--workspace <id>|all] [--json]
+
+List Linear custom views
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --model <type>        View type: issue, project, or all (default)
+  --limit <n>            Max rows to return (default and cap 50)
+  --workspace <id|all>  Connected Linear workspace id, or all
+
+Notes:
+  Defaults to --model all (issue and project custom views); pass --model issue or --model project to narrow.
+  Returns the most recently updated views, up to 50 (the RPC cap); result.truncated is true if more exist.
+  Pass --workspace all to list custom views across every connected Linear workspace.
+
+Examples:
+  $ orca linear view list --json
+  $ orca linear view list --model issue --workspace all --json

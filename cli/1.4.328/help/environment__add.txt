@@ -1,0 +1,17 @@
+orca environment add
+
+Usage: orca environment add --name <name> --pairing-code <code> [--json]
+
+Save a remote Orca runtime environment from a pairing code
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Pairing code for the server you want to save
+  --name <name>          Local name for this server, used with --environment
+
+Notes:
+  A code for a server that is already saved updates that server in place, keeping its name and id, once the server answers and accepts the code. Use this to pick up a new grant such as `orca pair --grant-desktop-control`.
+
+Examples:
+  $ orca environment add --name work-laptop --pairing-code orca://pair?code=...

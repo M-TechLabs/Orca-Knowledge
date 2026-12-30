@@ -1,0 +1,22 @@
+orca plugin enable
+
+Usage: orca plugin enable <plugin-key> [--approve <fingerprint>] [--json]
+
+Enable a plugin; code and capabilities need --approve
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --plugin
+  --approve
+
+Notes:
+  Content-only plugins (themes, icons, syntaxes, translations) need no approval. Anything that runs code or acts in Orca fails with approval_required, which lists exactly what it would be granted, why, and the command to re-run with --approve <fingerprint>. The fingerprint is bound to that plugin, version, files and access; anything different needs a new one.
+  Enabling a plugin that is already approved and running needs nothing; re-enabling a disabled plugin that runs code needs --approve again.
+  Exit codes: 0 ok, 1 error, 2 the plugin is invalid (plugin_invalid), 3 approval is needed (approval_required or approval_stale).
+
+Examples:
+  $ orca plugin enable acme.dusk
+  $ orca plugin enable acme.notes --approve ap1-…

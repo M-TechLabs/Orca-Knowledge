@@ -1,0 +1,79 @@
+[
+  {
+    "path": "ARCHITECTURE.md",
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/docs/ARCHITECTURE.md",
+    "version": "1.4.328",
+    "commit": "4f816346f01766765b7f5898dac160e3fed0160a",
+    "git_blob": "e3aefb47ad2bfbe68dddc43902444bb2278696af",
+    "kind": "architecture",
+    "status": "upstream-pinned",
+    "sha256": "0ec5966dc6cfe49ce692fca3dd8b1c352503661e78e6a6628f1f7fe6d2444d6d"
+  },
+  {
+    "path": "GLOSSARY.md",
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/docs/GLOSSARY.md",
+    "version": "1.4.328",
+    "commit": "4f816346f01766765b7f5898dac160e3fed0160a",
+    "git_blob": "4d6e8afd072fe1a7200eb6d57f4f2430de4276ef",
+    "kind": "architecture",
+    "status": "upstream-pinned",
+    "sha256": "be0fc0c91f18f3d1793510c675d409337cdbea36550d5ff04a2fa9243ae88df6"
+  },
+  {
+    "path": "precheck-runner.test.ts",
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/automations/dispatch/precheck-runner.test.ts",
+    "version": "1.4.328",
+    "commit": "4f816346f01766765b7f5898dac160e3fed0160a",
+    "git_blob": "3381c9d93413237e5f493d681a36348f713882d6",
+    "kind": "test",
+    "status": "upstream-pinned",
+    "sha256": "a19507df5525e154343a97bdf00f091179ff6f9b9e71cc03d56e28a04f2a9bbf"
+  },
+  {
+    "path": "worker-start-timeout.test.ts",
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/orchestration/workers/worker-start-timeout.test.ts",
+    "version": "1.4.328",
+    "commit": "4f816346f01766765b7f5898dac160e3fed0160a",
+    "git_blob": "69cbcb75cca491a091d1de7dca70c936d122c7e8",
+    "kind": "test",
+    "status": "upstream-pinned",
+    "sha256": "b8c305647fe31daee73a4f4425bcf515bb67d5b47af944edfbcef70507811377"
+  },
+  {
+    "path": "deleted-workspace-native-chats.test.ts",
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/main/workspaces/cleanup/chat-history/deleted-workspace-native-chats.test.ts",
+    "version": "1.4.328",
+    "commit": "4f816346f01766765b7f5898dac160e3fed0160a",
+    "git_blob": "6e123e221c0d83734585aa79010692781f763430",
+    "kind": "test",
+    "status": "upstream-pinned",
+    "sha256": "ceeb4f617deb3d5b043c020cafffaa5089ab61621b273bfea3794e61a5443a11"
+  },
+  {
+    "path": "v1.4.326-release-extract.md",
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.326",
+    "version": "1.4.326",
+    "kind": "release",
+    "status": "upstream-release-extract",
+    "published": "2026-12-28T21:09:31Z",
+    "sha256": "06b4a45acd762b73a2870f90ad0461b5b6280740681399fe13ba94427651d014"
+  },
+  {
+    "path": "v1.4.327-release-extract.md",
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.327",
+    "version": "1.4.327",
+    "kind": "release",
+    "status": "upstream-release-extract",
+    "published": "2026-12-29T18:19:52Z",
+    "sha256": "049cbb03884f9efd9fa93dda05bd024a9b36ebb3b327d8d54b7096d21c48c831"
+  },
+  {
+    "path": "v1.4.328-release-extract.md",
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.328",
+    "version": "1.4.328",
+    "kind": "release",
+    "status": "upstream-release-extract",
+    "published": "2026-12-30T14:57:26Z",
+    "sha256": "d603c6ee96df34e105a64a55a47eb380e746dc1c5b443882ec6ffd508f52c132"
+  }
+]

@@ -1,0 +1,10 @@
+orca profile state exports
+
+Usage: orca profile state exports [--profile-id <id>] [--json]
+
+List retained SQLite backups and JSON exports for profile-state recovery
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --profile-id

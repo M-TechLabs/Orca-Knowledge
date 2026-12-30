@@ -1,0 +1,18 @@
+orca plugin uninstall
+
+Usage: orca plugin uninstall <plugin-key> [--json]
+
+Remove an installed plugin and its saved data
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --plugin
+
+Notes:
+  Deletes plugins-data/<plugin-key> on the Orca host, along with the plugin files, approval and theme choices. The desktop app and servers running Electron also try to clear the plugin’s frame storage (localStorage, IndexedDB, cookies and cache). Never needs approval. Bundled plugins can only be disabled; development folders use `orca plugin dev unload`.
+
+Examples:
+  $ orca plugin uninstall acme.notes-panel

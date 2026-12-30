@@ -1,0 +1,20 @@
+orca workspace cleanup preview
+
+Usage: orca workspace cleanup preview [--json]
+
+Show what the cleanup rules would remove now, and why the rest stay
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+
+Notes:
+  Runs on the Orca that owns the repos: this computer by default, or a paired server with --environment or --pairing-code.
+  Rules are changed in Orca settings or `orca workspace cleanup rules set`; this command never changes them.
+  Removes nothing. Text output hides workspaces no rule watches (main workspaces, folder projects, projects with cleanup off); --json prints every row the host returned.
+
+Examples:
+  $ orca workspace cleanup preview
+  $ orca workspace cleanup preview --json

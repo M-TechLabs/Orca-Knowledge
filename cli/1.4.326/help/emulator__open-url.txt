@@ -1,0 +1,21 @@
+orca emulator open-url
+
+Usage: orca emulator open-url <url> [--device <id>] [--worktree <selector>] [--json]
+
+Open a web link or deep link on the device
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --url <url>            URL to navigate to
+  --device
+  --emulator
+  --worktree <selector>  Worktree selector such as identity:<identity>, id:<repo-id>::<path>, folder:<id> (where the command takes folder workspaces), name:<displayName>, branch:<branch>, issue:<number>, path:<path>, or active/current
+
+Notes:
+  Quote the URL in your shell. Fails with `emulator_url_unhandled` when no app on the device opens it.
+
+Examples:
+  $ orca emulator open-url 'myapp://orders/42?tab=items' --json

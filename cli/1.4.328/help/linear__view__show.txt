@@ -1,0 +1,22 @@
+orca linear view show
+
+Usage: orca linear view show <id|url> [--model issue|project] [--workspace <id>] [--json]
+
+Show details for a Linear custom view
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --model <type>        View type: issue or project; omit to detect it
+  --workspace <id>      Connected Linear workspace id
+  --id <id|url>         Linear custom view UUID, slug, or URL
+
+Notes:
+  Accepts a custom view UUID, slug, or https://linear.app/<org>/view/<id-or-slug> URL.
+  A URL picks the connected workspace by its organization; otherwise pass --workspace <id> when several are connected.
+
+Examples:
+  $ orca linear view show 923e0ba3-43e8-4c3e-ba7c-086dbdc554ce --json
+  $ orca linear view show https://linear.app/acme/view/release-blockers-b2d9e46c90d1 --json

@@ -1,0 +1,19 @@
+orca plugin validate
+
+Usage: orca plugin validate <dir|orca-plugin.json|orca-catalog.json> [--json]
+
+Check a plugin folder, manifest or catalog the way Orca will load it
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --path <path>          Path argument for the command
+
+Notes:
+  Runs the strict checks of `pnpm validate:plugin`: manifest, limits, execution profile, every theme, icon, syntax and translation file, and every file the manifest names.
+  Offline; never runs plugin code. The result says whether loading needs --approve and what it would grant.
+  Exit codes: 0 ok, 1 error, 2 the plugin is invalid (plugin_invalid), 3 approval is needed (approval_required or approval_stale).
+
+Examples:
+  $ orca plugin validate .
+  $ orca plugin validate ./dusk-theme --json

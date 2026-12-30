@@ -1,0 +1,19 @@
+orca plugin types
+
+Usage: orca plugin types <dir> [--json]
+
+Write the TypeScript typings for Orca plugins into a plugin folder
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --dir
+
+Notes:
+  Writes .orca/types/orca/index.d.ts and .orca/types/tsconfig.json; extend it from the plugin tsconfig (`"extends": "./.orca/types/tsconfig.json"`). `.orca/` ignores itself in Git, and Orca skips it when loading a development folder.
+  The typings match the Orca this CLI belongs to. `orca plugin dev load` rewrites them for folders that use TypeScript or components panels.
+  Runs on the machine that runs this command; it does not reach the Orca app.
+  Exit codes: 0 ok, 1 error, 2 the plugin is invalid (plugin_invalid), 3 approval is needed (approval_required or approval_stale).
+
+Examples:
+  $ orca plugin types .

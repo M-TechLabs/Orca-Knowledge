@@ -1,0 +1,23 @@
+orca calendar respond
+
+Usage: orca calendar respond <calendar:…:event:…> accept|decline|maybe [--series] [--account <email>] [--json]
+
+Answer an invitation: accept, decline or maybe
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --ref <ref>            Base ref to persist for the repo
+  --answer
+  --series
+  --calendar
+  --account
+
+Notes:
+  Acts as the Google account connected on this computer (your owner's, in a bot), with --account <email> when there are several. A bot needs its owner to turn Google on for it.
+  On a repeating event this changes the one occurrence named (refs from `orca calendar list` are occurrences); --series changes all of them.
+
+Examples:
+  $ orca calendar respond calendar:primary:event:7a1b2c_20261105T190000Z accept

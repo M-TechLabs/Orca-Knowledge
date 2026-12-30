@@ -1,0 +1,19 @@
+orca bot google-setup step
+
+Usage: orca bot google-setup step <account|project|apis|branding|links|publish|client|connect> --status <active|done|skipped|failed|pending> [--note <text>] [--json]
+
+Mark a setup step active, done, skipped or failed
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --step
+  --status
+  --note
+
+Notes:
+  Mark a step done only after reading the page shows it finished.
+  Connect, a step the person took with Let me do this one, and one you handed them finish only with their Done on its card. The sign-in screen step is the exception: once you read its policy box ticked, mark it done.
+  Who did it is recorded from the path: you in Do it for me, the person otherwise.

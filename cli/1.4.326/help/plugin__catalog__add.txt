@@ -1,0 +1,23 @@
+orca plugin catalog add
+
+Usage: orca plugin catalog add <owner/repo|git-url> [--ref <branch>] [--approve <fingerprint>] [--json]
+
+Add a plugin catalog; needs --approve
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --source
+  --ref <ref>            Base ref to persist for the repo
+  --approve
+
+Notes:
+  A catalog decides which repositories Orca installs and auto-updates plugins from, so adding one fails with approval_required until re-run with --approve <fingerprint> for that exact URL and branch. Adding one that is already there only refreshes it.
+  --ref defaults to main. Private catalogs use the Orca host’s Git credentials like installs do.
+  Exit codes: 0 ok, 1 error, 3 approval is needed (approval_required or approval_stale).
+
+Examples:
+  $ orca plugin catalog add acme/orca-catalog
+  $ orca plugin catalog add git@gitlab.com:acme/catalog.git --approve cat1-…

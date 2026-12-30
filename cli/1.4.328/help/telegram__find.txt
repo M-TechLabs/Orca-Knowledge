@@ -1,0 +1,18 @@
+orca telegram find
+
+Usage: orca telegram find [<name|@username|id>] [--workspace <ref>] [--json]
+
+List reachable Telegram people and groups matching an optional query
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --query <text>        Search text for matching refs
+  --workspace <selector> Existing worktree selector for automation runs
+
+Notes:
+  Run it from a bot's chat or one of its automation runs; it acts as that bot's own Telegram bot locally on this host.
+  Lists only the owner, seen people on Who can ask, and groups it is in with its owner or that are on Who can ask, once it has seen a message there. Telegram does not let bots message anyone who has not messaged the bot first.
+  Pass --workspace with a ref from `orca bot connectors` when the bot has more than one Telegram bot.

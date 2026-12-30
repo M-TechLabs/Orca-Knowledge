@@ -1,0 +1,18 @@
+orca jira search
+
+Usage: orca jira search <jql> [--limit <n>] [--site <id>] [--json]
+
+Search Jira issues with JQL
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --site
+  --limit <n>            Maximum number of rows to return
+  --jql
+
+Examples:
+  $ orca jira search "project = ENG AND status = 'In Progress'"
+  $ orca jira search "assignee = currentUser() AND updated >= -1d" --json

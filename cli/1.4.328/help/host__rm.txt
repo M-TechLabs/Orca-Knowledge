@@ -1,0 +1,19 @@
+orca host rm
+
+Usage: orca host rm --host ssh:<target-id> [--json]
+
+Remove one saved SSH target from this Orca host
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --host
+
+Notes:
+  Removes the target the same way Settings does: its connection closes, and the passive ~/.ssh/config import does not add the alias back. Restore removed hosts in Settings brings it back.
+  Takes only the --host ssh:<target-id> form that `orca host list` prints. This machine and paired Orca servers are refused; remove a paired server with `orca environment rm`.
+  --environment and --pairing-code are rejected rather than ignored: SSH targets are removed from this machine’s own Orca runtime.
+
+Examples:
+  $ orca host rm --host ssh:ssh-1783599077486-fyasux
+  $ orca host rm --host ssh:ssh-1783599077486-fyasux --json

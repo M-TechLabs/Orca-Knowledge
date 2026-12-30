@@ -1,0 +1,64 @@
+orca automations edit
+
+Usage: orca automations edit <id> [--name <name>] [--trigger <preset|cron|rrule|none>] [--on "<source>.<event> ..."|none]... [--setup run|skip] [--agent <agent>|bot] [--model <id>] [--effort <level>] [--runs-in new|chat|chat:<id>] [--results-to chat|thread|owner|none|channel:<channel>|linear:<issue>] [--once [--by <time>]] [--json]
+
+Edit an Orca automation
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --id <id>             Identifier for a target item or permission
+  --name <name>          Name for the new worktree or automation
+  --prompt <text>        Prompt text for agent-backed commands
+  --provider <agent>     Agent id such as codex, claude, or antigravity
+  --extra-agent-args=<args> Extra agent arguments for fresh runs; empty clears
+  --on
+  --agent <id>          Launch a known TUI agent in the first terminal
+  --model <id>          Provider model id for a new agent launch
+  --effort <level>      Reasoning effort for the selected model
+  --runs-in
+  --results-to
+  --once
+  --by
+  --precheck
+  --precheck-timeout
+  --repo <selector>      Repo selector such as id:<id>, name:<name>, or path:<path>
+  --workspace <selector> Existing worktree selector for automation runs
+  --project
+  --host
+  --project-host-setup
+  --source-context <json|null> Explicit TaskSourceContext for automation task/provider data
+  --workspace-mode <mode> existing or new-per-run
+  --base-branch <ref>    Base branch/ref to create the worktree from
+  --setup run|skip|inherit Setup policy for repo-defined setup hooks
+  --trigger <schedule>   Automation schedule preset, cron, or RRULE
+  --schedule <schedule>  Alias for --trigger
+  --time <HH:MM>        Time used with daily/weekdays/weekly presets
+  --day <0-6>           Day used with weekly preset, Sunday=0
+  --timezone <tz>       IANA timezone its times are in on every host (default: host clock)
+  --enabled              Enable the automation
+  --disabled             Disable the automation
+  --reuse-session        Reuse the previous live session for existing-workspace runs
+  --fresh-session        Disable session reuse for future runs
+  --missed-run-grace-minutes <n> Missed-run grace window
+
+Notes:
+  --on replaces the bot automation's events; --on none removes them. --trigger none removes the schedule, leaving its events.
+  --runs-in and --results-to change where a bot automation runs and where its results go, as on create; the automation keeps its id and run history.
+  --results-to thread needs --runs-in new or chat:<id>. With new, only events of Slack, GitHub, Linear, Feishu / Lark or Telegram can start the automation, and it cannot have a schedule. With chat:<id>, each run answers in the thread that chat answers, on a schedule, once or on events; a chat without a thread is refused, and --results-to none stops it.
+  To run a thread-reply automation in an existing chat, also change --results-to in the same edit.
+  --agent, --model and --effort change a bot automation's own agent: --model or --effort alone keeps its agent and other choices; another --agent starts that agent on its defaults; --agent bot goes back to the bot's agent.
+  Use --setup run|skip only for new-per-run automations. Omit it to preserve the saved setup choice.
+  Omit --precheck to keep the saved precheck and its timeout; pass --precheck-timeout alone to retime the saved command, or --precheck "" to remove the precheck.
+  Omit --base-branch to keep the saved base branch; pass --base-branch= or --base-branch "" to go back to the repository default base (--base-branch= is safer on Windows PowerShell 5.1).
+
+Examples:
+  $ orca automations edit 2f9e... --disabled
+  $ orca automations edit --id 2f9e... --trigger "30 * * * *" --json
+  $ orca automations edit 2f9e... --extra-agent-args=
+  $ orca automations edit 2f9e... --on "slack.mentioned in=C0123ABCD" --on "slack.reaction in=C0123ABCD contains=:rocket:"
+  $ orca automations edit 2f9e... --runs-in chat --results-to channel:C0123ABCD
+  $ orca automations edit 2f9e... --runs-in chat:9b12... --results-to chat
+  $ orca automations edit 2f9e... --agent bot

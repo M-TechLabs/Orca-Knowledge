@@ -1,0 +1,10 @@
+orca environment rm
+
+Usage: orca environment rm --environment <selector> [--json]
+
+Remove one saved Orca runtime environment
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them

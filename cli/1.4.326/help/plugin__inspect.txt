@@ -1,0 +1,18 @@
+orca plugin inspect
+
+Usage: orca plugin inspect <dir> [--json]
+
+Show what a plugin folder contributes, the access it asks for, and its content hash
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --path <path>          Path argument for the command
+
+Notes:
+  Validates like `orca plugin validate`, then hashes the files the way install does.
+  Use it to show your user exactly what a plugin would be allowed to do before loading it.
+  Exit codes: 0 ok, 1 error, 2 the plugin is invalid (plugin_invalid), 3 approval is needed (approval_required or approval_stale).
+
+Examples:
+  $ orca plugin inspect ./notes-editor --json

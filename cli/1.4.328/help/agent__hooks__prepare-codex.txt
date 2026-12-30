@@ -1,0 +1,9 @@
+orca agent hooks prepare-codex
+
+Usage: orca agent hooks prepare-codex
+
+Prepare a WSL pane's Orca-managed Codex home before a shell launch
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON

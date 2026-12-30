@@ -1,0 +1,17 @@
+orca browser extension reload
+
+Usage: orca browser extension reload <extension-id> [--json] | orca browser extension reload --path <folder> [--json]
+
+Reload an installed unpacked browser extension
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --extension-id <id>   Installed unpacked extension ID; also accepted positionally
+  --path <folder>        Source folder of exactly one installed unpacked extension
+
+Notes:
+  Desktop only. --path selects an already installed unpacked source folder; it never installs one.
+  Like the Settings reload button, this restarts the extension in every profile where it is enabled.

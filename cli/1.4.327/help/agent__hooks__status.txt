@@ -1,0 +1,16 @@
+orca agent hooks status
+
+Usage: orca agent hooks status [--environment <name>] [--json]
+
+Show whether Orca-managed agent status hooks are enabled locally and on SSH hosts
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+
+Examples:
+  $ orca agent hooks status
+  $ orca agent hooks status --environment my-ssh-host
+  $ orca agent hooks status --json

@@ -1,0 +1,18 @@
+orca bot composio events
+
+Usage: orca bot composio events --hook <hook id> --trigger <TRIGGER_SLUG> [--config <json>] [--json]
+
+Put the card in this bot's chat that sends a Composio trigger's events to one of its webhooks
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --hook
+  --trigger <schedule>   Automation schedule preset, cron, or RRULE
+  --config
+
+Notes:
+  Make the webhook's automation first; `orca webhooks list --bot <name>` gives its hook id.
+  One click on the card points the Composio project's events at the hook, saves Composio's signing secret on it and turns the trigger on. Your owner's answer reaches you as "Card composio-setup/events answered: …".

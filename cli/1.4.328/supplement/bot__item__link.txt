@@ -1,0 +1,19 @@
+orca bot item link
+
+Usage: orca bot item link <id> <ref>... [--json]
+
+Link workers, PRs, URLs or files to an item
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --id <id>             Identifier for a target item or permission
+  --ref <ref>            A worker, PR, URL or file to link
+
+Notes:
+  Run from a bot's chat: the item belongs to that bot and chat. Numbers are per computer; --environment reads another one.
+  Each text flag has a -file twin that reads a file or - (stdin), so quotes and backticks need no escaping.
+  <ref> is dispatch:<ctx_id>, automation:<id>, pr:<owner/repo#n> (or the PR URL), a URL or a file path. Terminal handles (`term_…`, `terminal:…`) and agent session IDs (`orca_session_id:…`) are refused: hand the task to an agent already running in a terminal with `orca orchestration worker-start --terminal <handle> --item <n> --spec '...'`, which creates and links a worker. Workers started with `worker-start --item` link themselves. Items of other bots take your own workers, PRs, URLs and files too; their status stays with their bot.
+  Linked `.html` files in the bot's folder can be opened live in the browser: rewrite the file in place to update it and keep any assets self-contained or in a subfolder; use `item comment --file` for frozen snapshots.

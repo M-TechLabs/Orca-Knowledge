@@ -1,0 +1,21 @@
+orca repo hide
+
+Usage: orca repo hide --repo <selector> [--host <host>] [--json]
+
+Hide a project from Orca's sidebar
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --repo <selector>      Repo selector such as id:<id>, name:<name>, or path:<path>
+  --host <host>          Which host's copy to hide: local, ssh:<target-id>, runtime:<id>, or a host name
+
+Notes:
+  Only the view changes: open terminals, agents, automations and scripts keep running, and repo list still lists the repo with hiddenAt set.
+  Hiding applies to one host's copy; with --host, it picks which copy of a repo set up on several hosts.
+  On a paired Orca server the flag lives on that server, so it hides the project for everyone connected to it.
+
+Examples:
+  $ orca repo hide --repo name:orca --json

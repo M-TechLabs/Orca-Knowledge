@@ -1,0 +1,19 @@
+orca plugin system on
+
+Usage: orca plugin system on [--json]
+
+Turn plugins on for the Orca host
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+
+Notes:
+  The same switch as "Turn on plugins" in Settings → Plugins, for a host with no window such as `orca serve`.
+  Approves nothing: only plugins approved earlier start; anything else still needs its own --approve.
+
+Examples:
+  $ orca plugin system on
+  $ orca plugin system on --environment build-box --json

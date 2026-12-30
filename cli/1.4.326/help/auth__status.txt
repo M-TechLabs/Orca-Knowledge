@@ -1,0 +1,17 @@
+orca auth status
+
+Usage: orca auth status [--json]
+
+Show which Orca account this host's Orca is signed in to
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+
+Notes:
+  Exits 0 when signed in and 1 otherwise.
+
+Examples:
+  $ orca auth status

@@ -1,0 +1,25 @@
+orca terminal split
+
+Usage: orca terminal split [--terminal <handle>] [--direction horizontal|vertical] [--command <text>] [--retry-split <leafId>] [--keep-open] [--json]
+
+Split an existing terminal pane
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --terminal <handle>  Runtime-issued terminal handle
+  --direction <dir>      Direction: up|down|left|right for scroll, horizontal|vertical for split
+  --command <text>       Command to run in the terminal on startup
+  --retry-split
+  --keep-open            Stay open after the worker finishes
+
+Notes:
+  --direction vertical puts the panes side by side; --direction horizontal stacks them.
+  Run from an orchestration worker, the new pane closes when that worker closes; pass --keep-open to keep it.
+  A timeout does not mean the split failed: the pane may still open and run --command. Re-run the same command with --retry-split <leafId> from the error to wait for that pane instead of splitting again.
+
+Examples:
+  $ orca terminal split --terminal term_abc123 --direction horizontal --json
+  $ orca terminal split --terminal term_abc123 --command "codex"

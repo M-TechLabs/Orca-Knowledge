@@ -1,0 +1,16 @@
+orca pair revoke
+
+Usage: orca pair revoke <id> [--json]
+
+Revoke access for a device or access link by ID
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --device-id
+
+Notes:
+  Run as the user running Orca on the server. Use an ID from `orca pair devices`.
+  Revocation immediately disconnects the device and revokes any links it created.

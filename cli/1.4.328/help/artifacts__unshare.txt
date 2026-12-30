@@ -1,0 +1,11 @@
+orca artifacts unshare
+
+Usage: orca artifacts unshare <file> [--api-url <url>] [--json]
+
+Delete the artifact associated with a previously shared file
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --api-url
+  --file

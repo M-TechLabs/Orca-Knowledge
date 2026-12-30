@@ -1,0 +1,21 @@
+orca agent installed
+
+Usage: orca agent installed [--worktree <selector>] [--json]
+
+List the agent CLIs installed on this host, with the IDs --agent takes
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --worktree <selector>  Worktree selector such as identity:<identity>, id:<repo-id>::<path>, folder:<id> (where the command takes folder workspaces), name:<displayName>, branch:<branch>, issue:<number>, path:<path>, or active/current
+
+Notes:
+  Lists the agents Orca detects on the host that can start: ones turned off in Settings → Agents are left out, and ones set up there with a custom command are included. Each `id` is what `orca agent launch --agent` and `orca worktree create --agent` take; `default` marks the user's default agent.
+  This lists installed agent CLIs, not running agents; use `orca agent list` for those.
+  --worktree checks where that workspace runs agents, such as its SSH host or WSL distro. A stopped WSL distro is not started to check.
+
+Examples:
+  $ orca agent installed --json
+  $ orca agent installed --worktree active

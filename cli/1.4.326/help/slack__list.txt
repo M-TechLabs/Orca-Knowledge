@@ -1,0 +1,19 @@
+orca slack list
+
+Usage: orca slack list <place> --title <title> --item <text> [--item <text>]... [--json]
+
+Make a Slack list of tasks and share it with a channel, as this bot
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --ref <ref>            Base ref to persist for the repo
+  --title <text>         Custom title for the terminal tab (omit to reset)
+  --item
+
+Notes:
+  Run it from a bot's chat or one of its automation runs; it acts as that bot's own Slack app, only where the bot already is. GitHub and Linear are your owner's: use `gh` and `orca linear`.
+  A place or message is a ref from an earlier command (slack:T…:C…[:thread][:message]), a Slack link or a #name; output always shows the ref and a label. Quote #names in the shell.
+  Each --item is one task, in order (up to 50), with a checkbox, an assignee and a due date people fill in. The answer gives its link. Slack lists need a paid Slack plan.

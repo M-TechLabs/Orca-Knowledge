@@ -1,0 +1,26 @@
+orca skills share
+
+Usage: orca skills share --skill <selector> [--skill <selector> ...] --bundle-name <name> [--release-notes <text>] [--json]
+
+Publish explicitly selected installed skills behind one unlisted link
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --skill <name>         Bundled skill to act on; repeat for several
+  --bundle-name
+  --release-notes
+
+Notes:
+  Share only when the user explicitly asks to share skills through Orca, and only the skills they named: a skill folder can hold scripts, configuration or credentials.
+  Requires the default-off permission in Settings → Share Skills.
+  The bundle name may be human-readable; Orca converts it to a portable lowercase package name.
+  Selectors are exact discovery IDs or unambiguous names from `orca skills installed`.
+  Only discovered skill directories can be selected; arbitrary paths and --all are not supported.
+  The resulting link is unlisted. Anyone with it can inspect and install the bundle.
+
+Examples:
+  $ orca skills share --skill frontend --bundle-name "Frontend Skills"
+  $ orca skills share --skill frontend --skill testing --bundle-name "Team Toolkit" --json

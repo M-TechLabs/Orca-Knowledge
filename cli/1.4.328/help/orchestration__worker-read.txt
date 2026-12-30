@@ -1,0 +1,24 @@
+orca orchestration worker-read
+
+Usage: orca orchestration worker-read --dispatch <dispatch_id> [--source <auto|transcript|terminal>] [--cursor <cursor>] [--limit <n>] [--json] [--full]
+
+Read bounded output from one supervised worker
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --dispatch
+  --source
+  --cursor <cursor>      Opaque cursor returned by a previous worker-read page
+  --limit <n>            Maximum number of rows to return
+  --full                 Print the full record Orca returned instead of the concise view
+
+Notes:
+  The default --source auto prefers a transcript or chat history and can fall back to labeled terminal output when available.
+  Explicit --source transcript requires a transcript or chat history from the provider or session. If none is available, it can return transcript_required.
+  For a worker with terminal output, retry without --cursor using --source auto or --source terminal. Otherwise, check the worker_done report or Task result.
+  A Dispatch created by orchestration dispatch reads from its adopted terminal with worker status unsupervised.
+  After release, worker-read needs the original transcript or chat history unless an older release saved a copy. Read terminal output before release.
+  A cursor is tied to its source. Omit --cursor to switch sources or start over after source_changed.

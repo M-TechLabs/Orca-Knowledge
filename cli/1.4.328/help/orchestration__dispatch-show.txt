@@ -1,0 +1,15 @@
+orca orchestration dispatch-show
+
+Usage: orca orchestration dispatch-show --task <task_id> [--preamble] [--from <handle>] [--json] [--full]
+
+Show dispatch context for a task
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --task
+  --preamble
+  --from <handle>        Coordinator handle the --preamble preview names (defaults to this chat or terminal)
+  --full                 Print the full record Orca returned instead of the concise view

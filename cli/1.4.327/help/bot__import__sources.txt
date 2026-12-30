@@ -1,0 +1,14 @@
+orca bot import sources
+
+Usage: orca bot import sources [--json]
+
+List the bots OpenClaw, Hermes and OpenBot keep on this computer, and their folders
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+
+Notes:
+  Reads folder names only; it opens no config, keys or databases.

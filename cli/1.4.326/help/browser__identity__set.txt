@@ -1,0 +1,16 @@
+orca browser identity set
+
+Usage: orca browser identity set --mode <clean|native> [--reset] [--json]
+
+Choose the browser identity for pages this Orca host renders
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --mode <mode>          Mode such as edit, diff, or both
+  --reset
+
+Notes:
+  Pages a paired desktop renders for this host use that desktop's identity.

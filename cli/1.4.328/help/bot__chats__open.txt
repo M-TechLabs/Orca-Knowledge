@@ -1,0 +1,22 @@
+orca bot chats open
+
+Usage: orca bot chats open <chat-id> [--bot <name>] [--focus] [--json]
+
+Open one of a bot's chats in its tab bar, by the id `orca bot chats` prints
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --bot
+  --chat
+  --focus                Reveal the created terminal session in Orca
+
+Notes:
+  A bot lives on the computer that runs the command, in ~/.orca/bots/<folder>.
+  Gives a chat its tab in the bot's home again, with its history. That works for a running chat that is not shown (an Orca restart can drop its tab) and for most closed chats, such as a task chat Orca closed once its task finished. --focus also makes it the active tab in the host's Orca window.
+  The id may carry its chat: prefix. `orca bot chats --all` lists closed chats with their ids.
+
+Examples:
+  $ orca bot chats open chat:orca_session_id:2f9e... --bot ranger --focus

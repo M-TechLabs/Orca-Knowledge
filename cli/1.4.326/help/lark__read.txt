@@ -1,0 +1,23 @@
+orca lark read
+
+Usage: orca lark read <place> [--limit <n>] [--before <token>] [--download <file id> [--out <path>]] [--json]
+
+Read recent messages in a Feishu / Lark group chat or thread, oldest first
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --ref <ref>            Base ref to persist for the repo
+  --limit <n>            Maximum number of rows to return
+  --before
+  --download
+  --out
+
+Notes:
+  Run it from a bot's chat or one of its automation runs; it acts as that bot's own Feishu / Lark app locally on this host.
+  A place is a group chat, thread, or message ref from `orca lark find` or `read` (lark:<appId>:<chatId>[:<threadId>][:<messageId>]) or an exact group name.
+  --limit is 1 to 50 (default 20). When older messages remain, the output ends with the --before token that reads them.
+  A message lists downloadable files by id; `read <message> --download <id>` saves one (up to 20 MB) to --out, or under its own name here (numbered when taken).
+  Reading group chat history requires admin approval for the im:message.group_msg permission in Feishu / Lark.

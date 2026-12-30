@@ -1,0 +1,19 @@
+orca teams react
+
+Usage: orca teams react <message> <emoji> [--remove] [--json]
+
+Add or remove an emoji reaction in the Microsoft Teams thread that woke this bot
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --ref <ref>            Base ref to persist for the repo
+  --emoji
+  --remove
+
+Notes:
+  Run it from the bot's chat that the thread woke; messages anywhere else are refused.
+  A message is a ref that `orca teams read` prints. For the message that woke you, `orca bot reply --react` needs no ref.
+  The emoji is a common one (👍 🎉) or its :shortcode:; a refusal lists the ones Teams takes. Orca manages 👀 there.

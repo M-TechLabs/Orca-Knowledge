@@ -1,0 +1,22 @@
+orca bot look-around set
+
+Usage: orca bot look-around set [--bot <name>] [--on|--off] [--every every-4h|every-2h|twice-daily|mornings] [--weekdays-only|--every-day] [--focus <text>] [--json]
+
+Change what a bot looks for, how often, or turn Look around on or off
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --bot
+  --on
+  --off
+  --every
+  --weekdays-only
+  --every-day
+  --focus                Reveal the created terminal session in Orca
+
+Notes:
+  Run from a bot’s chat it changes that bot; the chat shows what changed.
+  --focus "" clears it, so the bot looks for anything waiting on its owner.

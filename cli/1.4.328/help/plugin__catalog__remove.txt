@@ -1,0 +1,18 @@
+orca plugin catalog rm
+
+Usage: orca plugin catalog rm <id|name|url> [--json]
+
+Remove a plugin catalog
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --catalog
+
+Notes:
+  Never needs approval. Plugins installed from it stay installed but no longer update. Orca’s official catalog cannot be removed.
+
+Examples:
+  $ orca plugin catalog rm community

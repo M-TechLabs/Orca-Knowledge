@@ -1,0 +1,2 @@
+# Operational distinctions
+Based on the captured first-party skill guides and selected pinned tests. Task outcome is separate from resource release; a missing receipt cannot prove exit. A partial read is unknown, not zero. A scheduler skip and a completed silent turn are distinct. Configuration is not evidence of an actual launch or model. Historical notes are not permission. Verify the installed build and actual authorized state before taking action.

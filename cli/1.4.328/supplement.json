@@ -1,0 +1,226 @@
+{
+  "bot item add": {
+    "path": "supplement/bot__item__add.txt",
+    "hash": "57e1c08909e3af709c3699f80af7cbbf462acbfe5a4e7965058a4233f254cfa7",
+    "command": "bot item add",
+    "source": "src/cli/specs/bot-items.ts",
+    "line": 16,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/bot-items.ts#L16"
+  },
+  "bot item set": {
+    "path": "supplement/bot__item__set.txt",
+    "hash": "cb640546225b490c3a92846d998c5f466047104fa8de88986c859a1410a6a7e2",
+    "command": "bot item set",
+    "source": "src/cli/specs/bot-items.ts",
+    "line": 42,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/bot-items.ts#L42"
+  },
+  "bot item comment": {
+    "path": "supplement/bot__item__comment.txt",
+    "hash": "9713a38126dfb4ee223e6f763860a7d185dbcc0cd814912beda4732e1b4aee03",
+    "command": "bot item comment",
+    "source": "src/cli/specs/bot-items.ts",
+    "line": 84,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/bot-items.ts#L84"
+  },
+  "bot item done": {
+    "path": "supplement/bot__item__done.txt",
+    "hash": "98c1141bcd144c7ceb1cd2ffd9060c8c362e80401178c71c54d268a4031822a0",
+    "command": "bot item done",
+    "source": "src/cli/specs/bot-items.ts",
+    "line": 98,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/bot-items.ts#L98"
+  },
+  "bot item cancel": {
+    "path": "supplement/bot__item__cancel.txt",
+    "hash": "ae5ed752444af163fd35dfda7b9c2168da52a7dd0a83c054a96c16fe7f77b1ca",
+    "command": "bot item cancel",
+    "source": "src/cli/specs/bot-items.ts",
+    "line": 111,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/bot-items.ts#L111"
+  },
+  "bot item link": {
+    "path": "supplement/bot__item__link.txt",
+    "hash": "0975741e3e7e41fa407486856e2afe39137da0d9b068fb8fb8477339b3dee850",
+    "command": "bot item link",
+    "source": "src/cli/specs/bot-items.ts",
+    "line": 124,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/bot-items.ts#L124"
+  },
+  "bot item reassign": {
+    "path": "supplement/bot__item__reassign.txt",
+    "hash": "d522f1b119caabe758e7f67a26da36b0e6b5bed88d99c6eef828d2e427cd58a9",
+    "command": "bot item reassign",
+    "source": "src/cli/specs/bot-items.ts",
+    "line": 139,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/bot-items.ts#L139"
+  },
+  "bot item list": {
+    "path": "supplement/bot__item__list.txt",
+    "hash": "f6022395c78560a71a430084b1b769adf5eabb57be7352c8394f0f0fb1fafdad",
+    "command": "bot item list",
+    "source": "src/cli/specs/bot-items.ts",
+    "line": 152,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/bot-items.ts#L152"
+  },
+  "bot item show": {
+    "path": "supplement/bot__item__show.txt",
+    "hash": "808b9fc5e1811ca16d7ada6bb522a4f876fe9e8217dbfbdd968f8d9f1b509908",
+    "command": "bot item show",
+    "source": "src/cli/specs/bot-items.ts",
+    "line": 177,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/bot-items.ts#L177"
+  },
+  "bot new-chat": {
+    "path": "supplement/bot__new-chat.txt",
+    "hash": "5818778fc0229caaa38567f3cb26cd8debf7b4a02c1df1dcd41697b80568096a",
+    "command": "bot new-chat",
+    "source": "src/cli/specs/bot.ts",
+    "line": 113,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/bot.ts#L113"
+  },
+  "bot memory forget": {
+    "path": "supplement/bot__memory__forget.txt",
+    "hash": "3b180ef2c4ed160acbe5964084ef80e67d88a05f0d05a66c1e93b9442bef2725",
+    "command": "bot memory forget",
+    "source": "src/cli/specs/bot.ts",
+    "line": 124,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/bot.ts#L124"
+  },
+  "bot suggest": {
+    "path": "supplement/bot__suggest.txt",
+    "hash": "808be0c50e191a3f0b09a15ebec0c6394971fc0b2809d06eefa4b7e8401abdfc",
+    "command": "bot suggest",
+    "source": "src/cli/specs/bot.ts",
+    "line": 135,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/bot.ts#L135"
+  },
+  "bot work list": {
+    "path": "supplement/bot__work__list.txt",
+    "hash": "41b8d777195a350414e9ca71752434b0e7107a1689c88bd49e60c57849869f53",
+    "command": "bot work list",
+    "source": "src/cli/specs/bot.ts",
+    "line": 242,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/bot.ts#L242"
+  },
+  "bot work forget": {
+    "path": "supplement/bot__work__forget.txt",
+    "hash": "74908b8ca955e7458684349043a9e92212b4e6f1903e4421632ca87617379fd5",
+    "command": "bot work forget",
+    "source": "src/cli/specs/bot.ts",
+    "line": 250,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/bot.ts#L250"
+  },
+  "bot look-around set": {
+    "path": "supplement/bot__look-around__set.txt",
+    "hash": "df099e39395649110bd08ba9bc58cfee19ed08e78ddbd7d0a0b63a9b591952d2",
+    "command": "bot look-around set",
+    "source": "src/cli/specs/bot.ts",
+    "line": 260,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/bot.ts#L260"
+  },
+  "mcp connect": {
+    "path": "supplement/mcp__connect.txt",
+    "hash": "acbef4305debe7ae6209eef3d89f6447fd82876f3b1e537f5bb284e20577b6e7",
+    "command": "mcp connect",
+    "source": "src/cli/specs/mcp.ts",
+    "line": 18,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/mcp.ts#L18"
+  },
+  "mcp exec": {
+    "path": "supplement/mcp__exec.txt",
+    "hash": "057c0c7fbb79cc7ded061fd6a85053afc425b5bd1a83160686d4186af3a2d314",
+    "command": "mcp exec",
+    "source": "src/cli/specs/mcp.ts",
+    "line": 28,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/mcp.ts#L28"
+  },
+  "mcp env": {
+    "path": "supplement/mcp__env.txt",
+    "hash": "bd08428ddb7b02d3f528e83b3547c2ed345b609b6811ff47f13185ce9e4ceda6",
+    "command": "mcp env",
+    "source": "src/cli/specs/mcp.ts",
+    "line": 38,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/mcp.ts#L38"
+  },
+  "orchestration approve": {
+    "path": "supplement/orchestration__approve.txt",
+    "hash": "1b8de578572e2c3cfa571f34d9f577d0dae694f258a5bff5cbc56977e14ba79f",
+    "command": "orchestration approve",
+    "source": "src/cli/specs/orchestration-worker-specs.ts",
+    "line": 122,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/orchestration-worker-specs.ts#L122"
+  },
+  "orchestration worker-retain": {
+    "path": "supplement/orchestration__worker-retain.txt",
+    "hash": "21a1cc1f1fe1489013f43d1ac3b9ff7faa4ef6d06c780a637636b77cd5a227b2",
+    "command": "orchestration worker-retain",
+    "source": "src/cli/specs/orchestration-worker-specs.ts",
+    "line": 203,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/orchestration-worker-specs.ts#L203"
+  },
+  "teams find": {
+    "path": "supplement/teams__find.txt",
+    "hash": "6fd6fa9561d871e17790d9ae60b3a6385ed04b29ce449f6f8467a58370a26f54",
+    "command": "teams find",
+    "source": "src/cli/specs/teams.ts",
+    "line": 18,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/teams.ts#L18"
+  },
+  "teams read": {
+    "path": "supplement/teams__read.txt",
+    "hash": "07124282d2becfe3ec17f286d5b51ab26ea3c4f1e44ed59deff6ef47dc0d662e",
+    "command": "teams read",
+    "source": "src/cli/specs/teams.ts",
+    "line": 27,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/teams.ts#L27"
+  },
+  "teams post": {
+    "path": "supplement/teams__post.txt",
+    "hash": "0749cc4e81372689c7c8fa5dd4fef5ecaa73221190a52537f429e1e985d4b4ad",
+    "command": "teams post",
+    "source": "src/cli/specs/teams.ts",
+    "line": 39,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/teams.ts#L39"
+  },
+  "teams react": {
+    "path": "supplement/teams__react.txt",
+    "hash": "cb1441be00d3f68c199cadbb45da4f7a033f92116dcfadbd9283a071b2e9d21c",
+    "command": "teams react",
+    "source": "src/cli/specs/teams.ts",
+    "line": 53,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/teams.ts#L53"
+  },
+  "webhooks list": {
+    "path": "supplement/webhooks__list.txt",
+    "hash": "47d457d6bc356ed08e249ebb7f05220b27902d57dba682aa6cc5f98c54b6c2d9",
+    "command": "webhooks list",
+    "source": "src/cli/specs/webhooks.ts",
+    "line": 12,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/webhooks.ts#L12"
+  },
+  "webhooks show": {
+    "path": "supplement/webhooks__show.txt",
+    "hash": "db312ec6c8076c77ac116396188b578090ec4641930f3a7faf7a3d15c33dd963",
+    "command": "webhooks show",
+    "source": "src/cli/specs/webhooks.ts",
+    "line": 20,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/webhooks.ts#L20"
+  },
+  "webhooks calls": {
+    "path": "supplement/webhooks__calls.txt",
+    "hash": "c66f527323eccb2421c41465b21527c85d89674d4ea1686d1ad693b2d04948f4",
+    "command": "webhooks calls",
+    "source": "src/cli/specs/webhooks.ts",
+    "line": 28,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/webhooks.ts#L28"
+  },
+  "webhooks check": {
+    "path": "supplement/webhooks__check.txt",
+    "hash": "ab4e6f7739b136c0ecba2e9aa537dcc0f94bc9c8a05113b9a54dbdb3409cd63b",
+    "command": "webhooks check",
+    "source": "src/cli/specs/webhooks.ts",
+    "line": 38,
+    "url": "https://github.com/stablyai/orca/blob/4f816346f01766765b7f5898dac160e3fed0160a/src/cli/specs/webhooks.ts#L38"
+  }
+}

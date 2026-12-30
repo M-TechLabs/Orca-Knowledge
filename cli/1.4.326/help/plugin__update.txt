@@ -1,0 +1,26 @@
+orca plugin update
+
+Usage: orca plugin update <plugin-key|--all> [--approve <fingerprint>] [--json]
+
+Update one installed plugin, or all of them
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --plugin
+  --all
+  --approve
+
+Notes:
+  Catalog installs move to the release their catalog offers now; Git installs from a version tag move to the newest version tag, from a branch to its newest commit; commit pins stay put; folder installs re-copy the folder.
+  An update that asks for no new access, from the same repository, keeps its approval. One that grows access (new capabilities, a higher execution level, new commands, shortcuts or panels) or moves to another repository fails with approval_required and leaves the running version untouched.
+  --all updates everything it can. It exits 3 if any update waits on approval, with one --approve command per plugin, else 1 if any update failed (error.data.failed lists each one with its code); updates that installed stay installed.
+  Git runs on the Orca host with that host's own credentials (credential helper such as `gh auth setup-git`, Git Credential Manager or osxkeychain, or the SSH agent) and never prompts. A repository it cannot read fails with git_auth_failed, which names the host and how to sign Git in there. URLs carrying a username or token are refused.
+  Exit codes: 0 ok, 1 error, 3 approval is needed (approval_required or approval_stale).
+
+Examples:
+  $ orca plugin update acme.notes-panel
+  $ orca plugin update --all --json
+  $ orca plugin update acme.notes-panel --approve ap1-…

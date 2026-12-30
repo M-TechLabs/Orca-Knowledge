@@ -1,0 +1,19 @@
+orca google default
+
+Usage: orca google default [<email>] [--json]
+
+Show or set the Google account used when a command or automation names none
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --account
+
+Notes:
+  Without --account, Google commands and automation rules use this account. The first account connected here is the default until you pick another; removing it makes the oldest one left the default.
+  With no email, prints the default.
+  From a bot's chat, works once Google is on for that bot; a bot with chosen accounts sees and picks only among them.
+
+Examples:
+  $ orca google default
+  $ orca google default me@example.com

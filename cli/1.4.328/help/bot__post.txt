@@ -1,0 +1,19 @@
+orca bot post
+
+Usage: orca bot post --to owner (--text <text> | --text-file <path|->) [--bot <name>] [--json]
+
+Post a message to this bot's owner in their paired Feishu, Telegram or iMessage DM
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --to
+  --text <text>          Text payload to send or type
+  --text-file
+  --bot
+
+Notes:
+  Run from a bot's chat, or name the bot with --bot.
+  Pass multiline text as a file with --text-file <path> (- reads stdin), not a heredoc: heredocs can hang the shell when macOS pipe memory is low.

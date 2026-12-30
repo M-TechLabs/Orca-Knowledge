@@ -1,0 +1,30 @@
+orca skills update
+
+Usage: orca skills update [--skill <name>]... [--all] [--agent <name>[,<name>]] [--local] [--force] [--dry-run] [--json]
+
+Update Orca skills to the version this Orca build ships
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --skill <name>         Bundled skill to act on; repeat for several
+  --all
+  --agent <id>          Launch a known TUI agent in the first terminal
+  --local                Target the current project instead of the global install
+  --force                Replace skipped copies where possible, moving each to ~/.agents/.orca-skill-backups first.
+  --dry-run
+
+Notes:
+  Runs the same planner as `orca skills install`, but only at locations that already hold the skill; it never adds a skill, or an existing skill for another agent.
+  A copy that matches an older Orca release and has only SKILL.md can update in place. A copy with extra files or other differences may be skipped.
+  Use --force to replace skipped copies where possible. Orca moves each copy it replaces, including any extra files, to ~/.agents/.orca-skill-backups first, and prints where each one went.
+  Use `orca skills install` to add a skill for a newly detected agent.
+  Updates the global install by default. Use --local to update the current project.
+  Use --dry-run to print what would change and the plan digest without writing.
+  With --json, both dry runs and real runs print the plan, and real runs the result.
+  Omit --skill and --all to list updatable skill names.
+
+Examples:
+  $ orca skills update --all
+  $ orca skills update --skill orca-cli --dry-run
+  $ orca skills update --all --force

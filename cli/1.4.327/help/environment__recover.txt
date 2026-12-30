@@ -1,0 +1,21 @@
+orca environment recover
+
+Usage: orca environment recover --environment <selector> [--accept-changed-state --yes] [--json]
+
+Finish or undo a managed Orca server’s interrupted update, rollback or stop
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --accept-changed-state Restore the prelaunch snapshot over state a rejected build changed
+  --yes                  Confirm discarding what the rejected build changed
+
+Notes:
+  When a rejected build changed profile state, recover refuses rather than restart the previous build over it. --accept-changed-state --yes restores the prelaunch snapshot instead, the same as Restore in Settings > Orca on your SSH hosts; what the rejected build changed is discarded.
+  --environment names a managed Orca server this machine deployed over SSH (see `orca environment list`); it is a selector here, not a routing flag.
+  Runs on this machine’s Orca desktop app, the same action as Settings > Orca on your SSH hosts. A runtime without the SSH registry (headless `orca serve`) refuses it.
+
+Examples:
+  $ orca environment recover --environment build-box
+  $ orca environment recover --environment build-box --accept-changed-state --yes

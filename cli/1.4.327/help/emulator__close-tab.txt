@@ -1,0 +1,17 @@
+orca emulator close-tab
+
+Usage: orca emulator close-tab [<tabId>] [--worktree <selector>] [--json]
+
+Close a worktree's emulator tab, or one tab by id
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --tab <id>             Emulator tab id, from `orca emulator tabs`
+  --worktree <selector>  Worktree selector such as identity:<identity>, id:<repo-id>::<path>, folder:<id> (where the command takes folder workspaces), name:<displayName>, branch:<branch>, issue:<number>, path:<path>, or active/current
+
+Notes:
+  Works like closing the tab in Orca: unless someone else still watches the session, it ends and a device Orca booted shuts down.
+  If any of the tabs is pinned, nothing is closed (tab_pinned).

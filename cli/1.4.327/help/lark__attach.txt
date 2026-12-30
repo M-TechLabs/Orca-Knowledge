@@ -1,0 +1,21 @@
+orca lark attach
+
+Usage: orca lark attach <place|@person> --file <path> [--text <comment> | --text-file <path|->] [--json]
+
+Attach a file or image in a Feishu / Lark group, thread, or DM as this bot
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --ref <ref>            Base ref to persist for the repo
+  --file
+  --text <text>          Text payload to send or type
+  --text-file
+
+Notes:
+  Run it from a bot's chat or one of its automation runs; it acts as that bot's own Feishu / Lark app locally on this host.
+  A place or message is a ref from `orca lark find` or `read` (lark:<appId>:<chatId>[:<threadId>][:<messageId>]) or an exact group/@person name.
+  Pass a person ref from `orca lark find @name` (lark:<appId>:user:<openId>) to DM them directly.
+  Files up to 30 MB (images sent inline up to 10 MB). To attach in the chat that woke you, use `orca bot reply --file`; an attach there is refused.

@@ -1,0 +1,18 @@
+orca window focus
+
+Usage: orca window focus <window> [--json]
+
+Focus an Orca desktop window (or reopen the main window)
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --window
+
+Notes:
+  Accepts "main", a window key (or unique prefix), or a unique window title from `orca window list`.
+
+Examples:
+  $ orca window focus main
+  $ orca window focus acme-api
+  $ orca window focus <key>

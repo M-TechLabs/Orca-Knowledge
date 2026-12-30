@@ -1,0 +1,17 @@
+orca bot memory forget
+
+Usage: orca bot memory forget --fact <text> [--bot <name>] [--json]
+
+Take a fact out of MEMORY.md
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --fact
+  --bot
+
+Notes:
+  Pass the fact’s words, or its whole line. Every line stating it goes.
+  Use it to remove or replace a line: one taken out of MEMORY.md any other way is put back when the turn ends.

@@ -1,0 +1,18 @@
+orca google client import
+
+Usage: orca google client import <file> [--json]
+
+Add your team's Google client (a Desktop app client file) to this computer
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --file
+
+Notes:
+  Create it once in Google Cloud Console: Credentials › Create credentials › OAuth client ID › Desktop app, then click Download JSON in the "OAuth client created" dialog.
+  Web app clients, service-account keys and saved sign-ins are refused, with what to download instead.
+  Owner only: refused from a bot's chat.
+
+Examples:
+  $ orca google client import ~/Downloads/client_secret_123.json

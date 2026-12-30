@@ -1,0 +1,20 @@
+orca google disconnect
+
+Usage: orca google disconnect [--account <email>] [--revoke] [--json]
+
+Remove a Google account from this computer, and optionally revoke it at Google
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --account
+  --revoke
+
+Notes:
+  Without --revoke the sign-in is deleted here only; Google still lists the app under your account’s third-party access. --revoke cancels it at Google too.
+  --account is needed when more than one account is connected. Removing the default makes the oldest account left the default.
+  Owner only: refused from a bot's chat.
+
+Examples:
+  $ orca google disconnect
+  $ orca google disconnect --account me@example.com --revoke

@@ -1,0 +1,20 @@
+orca lark edit
+
+Usage: orca lark edit <message> (<text> | --text-file <path|->) [--json]
+
+Replace the text of one of this bot's own Feishu / Lark messages
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --pairing-code <code>  Run against a remote Orca server using an orca://pair?... code
+  --environment <selector> Run against a saved paired Orca server (id or name), a WSL host it relays (the `relayed-wsl:` selector `orca host list --include-wsl` prints), or `local` for this machine's own Orca over ORCA_ENVIRONMENT/ORCA_PAIRING_CODE; terminal handles belong to the server that issued them
+  --ref <ref>            Base ref to persist for the repo
+  --text <text>          Text payload to send or type
+  --text-file
+
+Notes:
+  Run it from a bot's chat or one of its automation runs; it acts as that bot's own Feishu / Lark app locally on this host.
+  A place or message is a ref from `orca lark find` or `read` (lark:<appId>:<chatId>[:<threadId>][:<messageId>]) or an exact group/@person name.
+  Feishu / Lark only allows this on messages this bot posted itself; anyone else's message is refused.
+  Pass multiline text as a file with --text-file <path> (- reads stdin), not a heredoc: heredocs can hang the shell when macOS pipe memory is low.

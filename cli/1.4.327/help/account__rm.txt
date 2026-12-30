@@ -1,0 +1,15 @@
+orca account rm
+
+Usage: orca account rm --agent claude|codex|opencode|devin|antigravity --account <id|email|label> [--json]
+
+Remove a managed agent account and its private data
+
+Options:
+  --help                 Show this help message
+  --json                 Emit machine-readable JSON
+  --agent <id>           Account provider: claude, codex, opencode, devin, or antigravity
+  --account
+
+Notes:
+  Deletes the credentials Orca saved for that account (and, for OpenCode and Devin, the conversation data in its profile). Stop its running agents first. System credentials are never removed.
+  The Antigravity account agy is signed in to cannot be removed. Removing the selected account clears the selection, so agy launches with its own login.
