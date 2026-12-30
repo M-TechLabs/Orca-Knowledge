@@ -1,0 +1,48 @@
+{
+  "version": "1.4.328",
+  "roles": {
+    "full": [
+      "orca-operational-intelligence",
+      "orca-core",
+      "orca-orchestration",
+      "orca-worker-lifecycle",
+      "orca-recovery",
+      "orca-resource-efficiency",
+      "orca-verification",
+      "orca-workspaces",
+      "orca-automations"
+    ],
+    "developer": [
+      "orca-operational-intelligence",
+      "orca-verification",
+      "orca-workspaces"
+    ],
+    "reviewer": [
+      "orca-operational-intelligence",
+      "orca-verification"
+    ],
+    "lead": [
+      "orca-operational-intelligence",
+      "orca-orchestration",
+      "orca-worker-lifecycle",
+      "orca-resource-efficiency",
+      "orca-verification"
+    ],
+    "operations": [
+      "orca-operational-intelligence",
+      "orca-core",
+      "orca-worker-lifecycle",
+      "orca-recovery",
+      "orca-resource-efficiency",
+      "orca-workspaces",
+      "orca-automations"
+    ],
+    "router": [
+      "orca-operational-intelligence"
+    ]
+  },
+  "adapters": {
+    "codex": ".agents/skills",
+    "claude": ".claude/skills"
+  }
+}

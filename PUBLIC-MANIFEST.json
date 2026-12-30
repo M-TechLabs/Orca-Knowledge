@@ -2201,5 +2201,15 @@
   "skills/orca-verification/SKILL.md": "995e9d72d695dfb1fa917ff42205ccb34066b4da7340f844ea4b629ac712eaf8",
   "skills/orca-worker-lifecycle/SKILL.md": "9a8ec4f9bb9224dbfc560520c8cd5d8c64c26b90f5bc56835cfc174c9c61de70",
   "skills/orca-workspaces/SKILL.md": "f9ef114f250be553ba519151d5cbf97282f455ef50c1422d28731a4779169ed7",
-  "operational/QUALIFICATION.md": "112188dacab8d55e714f7424b827b736b664514f1e6af9ad31c6da749bcfabe4"
+  "operational/QUALIFICATION.md": "112188dacab8d55e714f7424b827b736b664514f1e6af9ad31c6da749bcfabe4",
+  "operational/v2/context_profiler.py": "a0f027ce3228327eae24fc87bd935ed69eec3f20d610e9622e255fd15780d411",
+  "operational/v2/distribution.py": "fa7481fe34f9bbcc09c6c597b22c037e550754f74aaebf37b40caa47b753f7a1",
+  "operational/v2/README.md": "91175fde9f3b0baca5932001a037b9d2acb09583fc378d19fd2fb0007d976b17",
+  "operational/v2/roles.json": "3cb2531b1d33702cf53d809dfad1ed8538a49a16ea085172e54d750a30d5e54d",
+  "operational/v2/claude_profile.py": "39f569098c1605f9009a25853830551875d7be5a42188249c39a82cabb508da2",
+  "operational/v2/codex_discovery.py": "5baa862d8770797c11d853eef7d6aef013ae830a7b7d390133b3b6d0747bd301",
+  "operational/v2/OPTIMIZATIONS.md": "6104af2b8de448cb4f9b2d195aaa56885619e2d07e81f38adcb3858c6497ff5c",
+  "operational/v2/preflight.py": "7e0c3e8856b07e91f3efad40b1dac04d83e3073b54ce029b24eaa5cacfb8937e",
+  "operational/v2/QUALIFICATION.md": "37b0fd02b35fc5ec9400f2286b37075dd9c8dc4c69f4c4d4c62c3da559071f4a",
+  "operational/v2/verify.py": "2b777140e017259015857ad8946d47e375920f38c2ccdc44f6889d628b5d6a5b"
 }
