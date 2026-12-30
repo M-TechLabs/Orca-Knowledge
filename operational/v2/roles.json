@@ -43,6 +43,11 @@
   },
   "adapters": {
     "codex": ".agents/skills",
-    "claude": ".claude/skills"
+    "claude": ".claude/skills",
+    "gemini": ".agents/skills",
+    "opencode": ".agents/skills",
+    "copilot": ".agents/skills",
+    "dsh": ".agents/skills",
+    "antigravity": ".agents/skills"
   }
 }

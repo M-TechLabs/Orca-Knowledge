@@ -15,6 +15,10 @@ with tempfile.TemporaryDirectory(prefix="orca-v2-verify-") as root:
     claude=pathlib.Path(d.stage("reviewer","claude",root)["stage"])
     assert d.verify(full)["count"]==9 and d.verify(lean)["count"]==2 and d.verify(claude)["count"]==2
     sizes=[p.pack(x) for x in (full,lean,claude)]
+    families=["codex","claude","gemini","opencode","copilot","antigravity","dsh"]
+    for family in families:
+        pack=d.stage("reviewer",family,root)
+        assert d.verify(pack["stage"])["skillNames"]==["orca-operational-intelligence","orca-verification"]
     assert sizes[1]["metadataBytes"]<sizes[0]["metadataBytes"] and sizes[1]==sizes[2]
     rejects(lambda:d.plan("unknown","codex"));rejects(lambda:d.plan("reviewer","unknown"))
     skillroot=lean/".agents/skills"
@@ -32,4 +36,4 @@ with tempfile.TemporaryDirectory(prefix="orca-v2-verify-") as root:
     assert len(pre.packet("audit.worker-result","1.4.328").encode())<=1500
     rejects(lambda:pre.packet("audit.worker-result","1.4.327"))
     rejects(lambda:pre.packet("unknown","1.4.328"))
-    print(json.dumps({"ok":True,"packs":3,"negativeCases":8,"full":sizes[0],"reviewer":sizes[1],"inferenceTurns":0}))
+    print(json.dumps({"ok":True,"packs":3,"familyPacks":len(families),"negativeCases":8,"full":sizes[0],"reviewer":sizes[1],"inferenceTurns":0}))
