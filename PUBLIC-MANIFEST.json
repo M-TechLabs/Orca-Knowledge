@@ -2042,6 +2042,7 @@
   "operational/v2/QUALIFICATION-7-FAMILIES.md": "40123869d0d3d6232d8fb13227acffd50a9957be250b7087f415f9f59dd68417",
   "operational/v2/QUALIFICATION.md": "37b0fd02b35fc5ec9400f2286b37075dd9c8dc4c69f4c4d4c62c3da559071f4a",
   "operational/v2/README.md": "a707e36edbcdf960c805c5c5788bc1167d92c0daa1af9eabe753c47e159ec42c",
+  "operational/v2/RUNTIME-QUALIFICATION-FOLLOWUP-2026-12-30.md": "43b371b75107c1fc8003cbbfdf6329e78dd7b903b82da66108789e374a397278",
   "operational/v2/acp_discovery.py": "415a86af4caffadf2169e80a6ebbc4cd6c6e740a315c3e64b3c166d7f19ac925",
   "operational/v2/claude_profile.py": "39f569098c1605f9009a25853830551875d7be5a42188249c39a82cabb508da2",
   "operational/v2/codex_discovery.py": "5baa862d8770797c11d853eef7d6aef013ae830a7b7d390133b3b6d0747bd301",
