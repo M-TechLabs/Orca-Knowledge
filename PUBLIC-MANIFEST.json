@@ -2214,5 +2214,6 @@
   "operational/v2/verify.py": "f49e5fbe1c31d79bf6b4730d7ac19f62467fd91678fd7532658899b7f3663baf",
   "operational/v2/acp_discovery.py": "415a86af4caffadf2169e80a6ebbc4cd6c6e740a315c3e64b3c166d7f19ac925",
   "operational/v2/dsh_discovery.mjs": "df3574dbfe0708d736fea42751122cae0c4c187c26bdb51089ea60944479cc02",
-  "operational/v2/QUALIFICATION-7-FAMILIES.md": "40123869d0d3d6232d8fb13227acffd50a9957be250b7087f415f9f59dd68417"
+  "operational/v2/QUALIFICATION-7-FAMILIES.md": "40123869d0d3d6232d8fb13227acffd50a9957be250b7087f415f9f59dd68417",
+  "operational/v2/CANARY-2026-12-30.md": "603f338915610eda97ca0362da043718e1f3d3583e968ea9d71f499af565133d"
 }
