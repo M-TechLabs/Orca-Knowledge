@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "version": "1.4.328",
+  "scope": "qualification only; not a dispatch or spend authorization",
+  "production": "hold",
+  "inputs": "matched frozen workload, baseline raw reference versus deterministic preflight",
+  "familyTopic": {
+    "codex": {
+      "audit.worker-result": "next-canary-only",
+      "workspace.retention": "hold-performance-regression",
+      "resource.accounting": "next-canary-only"
+    },
+    "antigravity": {
+      "audit.worker-result": "next-canary-only",
+      "workspace.retention": "next-canary-only",
+      "resource.accounting": "next-canary-only"
+    },
+    "claude": {
+      "audit.worker-result": "next-canary-only",
+      "workspace.retention": "next-canary-only",
+      "resource.accounting": "next-canary-only"
+    },
+    "dsh": {
+      "audit.worker-result": "next-canary-only",
+      "workspace.retention": "next-canary-only",
+      "resource.accounting": "next-canary-only"
+    }
+  },
+  "default": "no automatic injection",
+  "requirements": [
+    "explicit relevant topic",
+    "pinned version and manifest",
+    "new isolated session only",
+    "Fast off",
+    "confirmed owner-approved DeepSeek off-peak window",
+    "no existing session mutation",
+    "quality and usage telemetry",
+    "verified rollback",
+    "independent review before production promotion"
+  ]
+}

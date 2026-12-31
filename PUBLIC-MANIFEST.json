@@ -2218,5 +2218,7 @@
   "operational/v2/CANARY-2026-12-30.md": "603f338915610eda97ca0362da043718e1f3d3583e968ea9d71f499af565133d",
   "operational/v2/DEEPSEEK-CANARY-2026-12-30.md": "1f54e03c76789daa977f4aa31f23c341d8ca43b0989ebd418ddd586530cbd1f9",
   "operational/v2/DEEPSEEK-HEADLESS-2026-12-30.md": "48d59d0e04e2bd427398e82a8f18733382b7b579315b7133701786f036921f76",
-  "operational/v2/deepseek-headless-account.yml": "9ccf74f865bb76bb41d5558a216301c8ac207b9ebc65d73ce0e4ee9295e81f69"
+  "operational/v2/deepseek-headless-account.yml": "9ccf74f865bb76bb41d5558a216301c8ac207b9ebc65d73ce0e4ee9295e81f69",
+  "operational/v2/FOUR-FAMILY-QUALIFICATION-2026-12-30.md": "b1406d40cb93c8c60dc0443afdd539d3890e7ff143111833b14885f7c7e4aff2",
+  "operational/v2/promotion-matrix.json": "c69001d28fd40cbab97bb0e050d1419dbd6efd8df3298838bbad5ffa60cc87bd"
 }
